@@ -370,6 +370,32 @@ def main() -> None:
             st.bar_chart(list(st.session_state.recent_minutes))
 
     left_col, right_col = st.columns([2, 1], gap="large")
+    st.markdown(
+        """
+        <style>
+            /* Make the right column sticky */
+            [data-testid="column"]:nth-child(2) {
+                position: sticky !important;
+                top: 1rem !important;
+                align-self: start !important;
+                height: auto !important;
+                overflow-y: auto !important;
+                max-height: 90vh !important;
+            }
+
+            /* Disable sticky on narrow screens where columns stack */
+            @media (max-width: 900px) {
+                [data-testid="column"]:nth-child(2) {
+                    position: static !important;
+                    top: auto !important;
+                    max-height: none !important;
+                    overflow-y: visible !important;
+                }
+            }
+        </style>
+        """,
+        unsafe_allow_html=True,
+    )
 
     with left_col:
         render_example_queries(is_streaming=is_streaming)
