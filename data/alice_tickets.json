@@ -1,0 +1,4 @@
+[
+  {"id": "T100", "date": "2025-04-01", "issue": "Payment failed", "resolution": "Refund issued", "customer": "Alice"},
+  {"id": "T101", "date": "2025-04-10", "issue": "Login not working", "resolution": "Password reset", "customer": "Alice"}
+]
