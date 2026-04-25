@@ -1,0 +1,3987 @@
+[
+  {
+    "customer_id": "CUST0001",
+    "name": "John Doe",
+    "account_type": "retail",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [
+      "credit card charge dispute",
+      "branch service delay"
+    ],
+    "product_holdings": [
+      "savings",
+      "credit card",
+      "term deposit"
+    ],
+    "contact_log": "2026-04-21",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Nadia",
+    "missed_payments": 1,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0002",
+    "name": "Sarah Khan",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "loan processing delay"
+    ],
+    "product_holdings": [
+      "savings",
+      "insurance"
+    ],
+    "contact_log": "2026-04-18",
+    "risk_rating": "low",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 0,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0003",
+    "name": "Ayesha Malik",
+    "account_type": "corporate",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [
+      "delayed inward remittance"
+    ],
+    "product_holdings": [
+      "current account",
+      "wealth advisory",
+      "term deposit"
+    ],
+    "contact_log": "2026-04-23",
+    "risk_rating": "high",
+    "relationship_manager": "RM Sana",
+    "missed_payments": 4,
+    "open_complaints": true,
+    "open_complaints_count": 2
+  },
+  {
+    "customer_id": "CUST0004",
+    "name": "Omar Hussain",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "unauthorized transaction alert"
+    ],
+    "product_holdings": [
+      "savings"
+    ],
+    "contact_log": "2026-01-16",
+    "risk_rating": "low",
+    "relationship_manager": "RM Aamir",
+    "missed_payments": 4,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0005",
+    "name": "Sadia Tariq",
+    "account_type": "corporate",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [
+      "credit card charge dispute",
+      "ATM cash withdrawal issue"
+    ],
+    "product_holdings": [
+      "home loan",
+      "term deposit",
+      "credit card"
+    ],
+    "contact_log": "2026-02-01",
+    "risk_rating": "low",
+    "relationship_manager": "RM Umair",
+    "missed_payments": 1,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0006",
+    "name": "Sarah Khan",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "unauthorized transaction alert"
+    ],
+    "product_holdings": [
+      "savings",
+      "current account",
+      "wealth advisory"
+    ],
+    "contact_log": "2026-03-04",
+    "risk_rating": "low",
+    "relationship_manager": "RM Bilal",
+    "missed_payments": 0,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0007",
+    "name": "Fatima Shah",
+    "account_type": "corporate",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "delayed inward remittance",
+      "unauthorized transaction alert",
+      "loan processing delay"
+    ],
+    "product_holdings": [
+      "auto loan",
+      "current account"
+    ],
+    "contact_log": "2026-02-15",
+    "risk_rating": "low",
+    "relationship_manager": "RM Sana",
+    "missed_payments": 3,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0008",
+    "name": "Ayesha Tariq",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "branch service delay"
+    ],
+    "product_holdings": [
+      "current account",
+      "insurance",
+      "savings",
+      "term deposit"
+    ],
+    "contact_log": "2026-04-04",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Nadia",
+    "missed_payments": 1,
+    "open_complaints": true,
+    "open_complaints_count": 3
+  },
+  {
+    "customer_id": "CUST0009",
+    "name": "Sarah Tariq",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "branch service delay",
+      "mobile app downtime"
+    ],
+    "product_holdings": [
+      "auto loan"
+    ],
+    "contact_log": "2026-03-12",
+    "risk_rating": "low",
+    "relationship_manager": "RM Nadia",
+    "missed_payments": 2,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0010",
+    "name": "Usman Tariq",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "branch service delay"
+    ],
+    "product_holdings": [
+      "auto loan"
+    ],
+    "contact_log": "2026-02-19",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Bilal",
+    "missed_payments": 3,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0011",
+    "name": "Zain Khan",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "wealth advisory",
+      "savings",
+      "insurance"
+    ],
+    "contact_log": "2026-01-02",
+    "risk_rating": "high",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 5,
+    "open_complaints": true,
+    "open_complaints_count": 2
+  },
+  {
+    "customer_id": "CUST0012",
+    "name": "Imran Shah",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "loan processing delay",
+      "mobile app downtime",
+      "branch service delay"
+    ],
+    "product_holdings": [
+      "credit card",
+      "term deposit"
+    ],
+    "contact_log": "2026-04-03",
+    "risk_rating": "low",
+    "relationship_manager": "RM Sana",
+    "missed_payments": 2,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0013",
+    "name": "Hassan Raza",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "unauthorized transaction alert"
+    ],
+    "product_holdings": [
+      "insurance",
+      "term deposit",
+      "wealth advisory"
+    ],
+    "contact_log": "2025-12-30",
+    "risk_rating": "low",
+    "relationship_manager": "RM Aamir",
+    "missed_payments": 1,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0014",
+    "name": "Fatima Butt",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "mobile app downtime"
+    ],
+    "product_holdings": [
+      "savings"
+    ],
+    "contact_log": "2025-12-30",
+    "risk_rating": "low",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0015",
+    "name": "Fatima Butt",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "unauthorized transaction alert"
+    ],
+    "product_holdings": [
+      "home loan",
+      "insurance",
+      "wealth advisory",
+      "term deposit"
+    ],
+    "contact_log": "2026-04-12",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 2,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0016",
+    "name": "Sadia Khan",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "insurance"
+    ],
+    "contact_log": "2026-01-12",
+    "risk_rating": "high",
+    "relationship_manager": "RM Bilal",
+    "missed_payments": 3,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0017",
+    "name": "Omar Shah",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "credit card charge dispute",
+      "mobile app downtime",
+      "delayed inward remittance"
+    ],
+    "product_holdings": [
+      "savings"
+    ],
+    "contact_log": "2026-01-07",
+    "risk_rating": "low",
+    "relationship_manager": "RM Aamir",
+    "missed_payments": 0,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0018",
+    "name": "Hina Iqbal",
+    "account_type": "corporate",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [
+      "loan processing delay"
+    ],
+    "product_holdings": [
+      "savings",
+      "current account",
+      "home loan",
+      "wealth advisory"
+    ],
+    "contact_log": "2025-12-27",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Nadia",
+    "missed_payments": 0,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0019",
+    "name": "Sadia Shah",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "credit card charge dispute",
+      "loan processing delay",
+      "ATM cash withdrawal issue"
+    ],
+    "product_holdings": [
+      "savings",
+      "auto loan"
+    ],
+    "contact_log": "2026-04-17",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Aamir",
+    "missed_payments": 3,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0020",
+    "name": "Ahmed Sheikh",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "credit card"
+    ],
+    "contact_log": "2026-04-16",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Bilal",
+    "missed_payments": 4,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0021",
+    "name": "Omar Sheikh",
+    "account_type": "retail",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "insurance"
+    ],
+    "contact_log": "2026-02-11",
+    "risk_rating": "low",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 2,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0022",
+    "name": "Imran Sheikh",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "delayed inward remittance",
+      "ATM cash withdrawal issue"
+    ],
+    "product_holdings": [
+      "savings"
+    ],
+    "contact_log": "2026-02-11",
+    "risk_rating": "high",
+    "relationship_manager": "RM Aamir",
+    "missed_payments": 0,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0023",
+    "name": "Ayesha Raza",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "term deposit",
+      "credit card"
+    ],
+    "contact_log": "2026-01-08",
+    "risk_rating": "low",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 0,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0024",
+    "name": "Zain Butt",
+    "account_type": "retail",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [
+      "unauthorized transaction alert",
+      "mobile app downtime"
+    ],
+    "product_holdings": [
+      "auto loan",
+      "savings"
+    ],
+    "contact_log": "2026-01-19",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 2,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0025",
+    "name": "Hina Iqbal",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "branch service delay",
+      "delayed inward remittance"
+    ],
+    "product_holdings": [
+      "savings",
+      "wealth advisory",
+      "term deposit"
+    ],
+    "contact_log": "2026-04-19",
+    "risk_rating": "low",
+    "relationship_manager": "RM Bilal",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0026",
+    "name": "John Ahmed",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "branch service delay",
+      "mobile app downtime",
+      "unauthorized transaction alert"
+    ],
+    "product_holdings": [
+      "credit card"
+    ],
+    "contact_log": "2026-01-08",
+    "risk_rating": "low",
+    "relationship_manager": "RM Sana",
+    "missed_payments": 3,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0027",
+    "name": "Omar Butt",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "home loan",
+      "term deposit",
+      "current account"
+    ],
+    "contact_log": "2026-03-10",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Nadia",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 2
+  },
+  {
+    "customer_id": "CUST0028",
+    "name": "Ayesha Khan",
+    "account_type": "corporate",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "loan processing delay"
+    ],
+    "product_holdings": [
+      "insurance",
+      "savings"
+    ],
+    "contact_log": "2026-01-14",
+    "risk_rating": "high",
+    "relationship_manager": "RM Umair",
+    "missed_payments": 5,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0029",
+    "name": "Fatima Raza",
+    "account_type": "corporate",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "savings",
+      "insurance",
+      "home loan",
+      "current account"
+    ],
+    "contact_log": "2026-03-11",
+    "risk_rating": "low",
+    "relationship_manager": "RM Bilal",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0030",
+    "name": "Hina Tariq",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "term deposit",
+      "wealth advisory",
+      "auto loan"
+    ],
+    "contact_log": "2026-01-07",
+    "risk_rating": "low",
+    "relationship_manager": "RM Aamir",
+    "missed_payments": 1,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0031",
+    "name": "Mariam Shah",
+    "account_type": "retail",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [
+      "mobile app downtime",
+      "loan processing delay"
+    ],
+    "product_holdings": [
+      "term deposit",
+      "wealth advisory",
+      "credit card",
+      "home loan"
+    ],
+    "contact_log": "2026-04-10",
+    "risk_rating": "low",
+    "relationship_manager": "RM Sana",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 3
+  },
+  {
+    "customer_id": "CUST0032",
+    "name": "Hassan Tariq",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "ATM cash withdrawal issue"
+    ],
+    "product_holdings": [
+      "current account",
+      "term deposit",
+      "credit card",
+      "auto loan"
+    ],
+    "contact_log": "2026-01-06",
+    "risk_rating": "low",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 1,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0033",
+    "name": "Mariam Sheikh",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "credit card charge dispute"
+    ],
+    "product_holdings": [
+      "insurance",
+      "term deposit",
+      "wealth advisory",
+      "current account"
+    ],
+    "contact_log": "2026-03-17",
+    "risk_rating": "low",
+    "relationship_manager": "RM Aamir",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0034",
+    "name": "Omar Butt",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "delayed inward remittance",
+      "loan processing delay"
+    ],
+    "product_holdings": [
+      "home loan",
+      "auto loan",
+      "wealth advisory",
+      "current account"
+    ],
+    "contact_log": "2026-03-19",
+    "risk_rating": "low",
+    "relationship_manager": "RM Umair",
+    "missed_payments": 3,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0035",
+    "name": "Fatima Raza",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "credit card charge dispute",
+      "loan processing delay"
+    ],
+    "product_holdings": [
+      "savings",
+      "wealth advisory"
+    ],
+    "contact_log": "2026-02-05",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Aamir",
+    "missed_payments": 5,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0036",
+    "name": "Usman Butt",
+    "account_type": "retail",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [
+      "delayed inward remittance",
+      "loan processing delay",
+      "credit card charge dispute"
+    ],
+    "product_holdings": [
+      "savings",
+      "insurance"
+    ],
+    "contact_log": "2026-01-15",
+    "risk_rating": "low",
+    "relationship_manager": "RM Bilal",
+    "missed_payments": 2,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0037",
+    "name": "John Sheikh",
+    "account_type": "corporate",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "credit card",
+      "insurance",
+      "home loan",
+      "auto loan"
+    ],
+    "contact_log": "2026-03-15",
+    "risk_rating": "high",
+    "relationship_manager": "RM Nadia",
+    "missed_payments": 1,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0038",
+    "name": "Sarah Shah",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "credit card charge dispute",
+      "unauthorized transaction alert",
+      "delayed inward remittance"
+    ],
+    "product_holdings": [
+      "auto loan",
+      "insurance",
+      "current account",
+      "credit card"
+    ],
+    "contact_log": "2026-02-21",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 1,
+    "open_complaints": true,
+    "open_complaints_count": 2
+  },
+  {
+    "customer_id": "CUST0039",
+    "name": "Hina Doe",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "credit card",
+      "current account"
+    ],
+    "contact_log": "2026-01-24",
+    "risk_rating": "low",
+    "relationship_manager": "RM Nadia",
+    "missed_payments": 0,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0040",
+    "name": "Sarah Malik",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "delayed inward remittance",
+      "branch service delay",
+      "mobile app downtime"
+    ],
+    "product_holdings": [
+      "wealth advisory",
+      "savings",
+      "credit card",
+      "term deposit"
+    ],
+    "contact_log": "2026-01-05",
+    "risk_rating": "high",
+    "relationship_manager": "RM Nadia",
+    "missed_payments": 1,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0041",
+    "name": "Sadia Doe",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "credit card charge dispute",
+      "ATM cash withdrawal issue",
+      "delayed inward remittance"
+    ],
+    "product_holdings": [
+      "savings",
+      "home loan",
+      "credit card",
+      "insurance"
+    ],
+    "contact_log": "2026-01-07",
+    "risk_rating": "low",
+    "relationship_manager": "RM Bilal",
+    "missed_payments": 3,
+    "open_complaints": true,
+    "open_complaints_count": 2
+  },
+  {
+    "customer_id": "CUST0042",
+    "name": "Ayesha Raza",
+    "account_type": "corporate",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "insurance"
+    ],
+    "contact_log": "2026-04-01",
+    "risk_rating": "low",
+    "relationship_manager": "RM Nadia",
+    "missed_payments": 4,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0043",
+    "name": "Sadia Shah",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "loan processing delay",
+      "delayed inward remittance"
+    ],
+    "product_holdings": [
+      "current account",
+      "home loan",
+      "savings"
+    ],
+    "contact_log": "2026-04-18",
+    "risk_rating": "high",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 2
+  },
+  {
+    "customer_id": "CUST0044",
+    "name": "Ali Sheikh",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "home loan",
+      "insurance"
+    ],
+    "contact_log": "2026-04-05",
+    "risk_rating": "low",
+    "relationship_manager": "RM Nadia",
+    "missed_payments": 5,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0045",
+    "name": "Hamza Butt",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "credit card charge dispute",
+      "branch service delay"
+    ],
+    "product_holdings": [
+      "credit card"
+    ],
+    "contact_log": "2026-02-09",
+    "risk_rating": "low",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0046",
+    "name": "Sarah Iqbal",
+    "account_type": "retail",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [
+      "mobile app downtime"
+    ],
+    "product_holdings": [
+      "current account",
+      "term deposit"
+    ],
+    "contact_log": "2026-01-06",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Aamir",
+    "missed_payments": 1,
+    "open_complaints": true,
+    "open_complaints_count": 2
+  },
+  {
+    "customer_id": "CUST0047",
+    "name": "Usman Raza",
+    "account_type": "corporate",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "mobile app downtime",
+      "branch service delay"
+    ],
+    "product_holdings": [
+      "savings",
+      "insurance",
+      "home loan"
+    ],
+    "contact_log": "2026-04-11",
+    "risk_rating": "low",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0048",
+    "name": "Hamza Khan",
+    "account_type": "retail",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [
+      "branch service delay",
+      "loan processing delay"
+    ],
+    "product_holdings": [
+      "wealth advisory",
+      "home loan",
+      "term deposit",
+      "auto loan"
+    ],
+    "contact_log": "2026-01-05",
+    "risk_rating": "low",
+    "relationship_manager": "RM Aamir",
+    "missed_payments": 3,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0049",
+    "name": "Hassan Iqbal",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "ATM cash withdrawal issue",
+      "mobile app downtime",
+      "delayed inward remittance"
+    ],
+    "product_holdings": [
+      "credit card",
+      "home loan",
+      "current account"
+    ],
+    "contact_log": "2026-03-12",
+    "risk_rating": "low",
+    "relationship_manager": "RM Sana",
+    "missed_payments": 3,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0050",
+    "name": "John Hussain",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "insurance",
+      "home loan"
+    ],
+    "contact_log": "2026-01-26",
+    "risk_rating": "low",
+    "relationship_manager": "RM Umair",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 2
+  },
+  {
+    "customer_id": "CUST0051",
+    "name": "Hassan Malik",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "ATM cash withdrawal issue"
+    ],
+    "product_holdings": [
+      "wealth advisory",
+      "auto loan",
+      "insurance"
+    ],
+    "contact_log": "2026-01-19",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 0,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0052",
+    "name": "Fatima Hussain",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "ATM cash withdrawal issue"
+    ],
+    "product_holdings": [
+      "credit card"
+    ],
+    "contact_log": "2026-01-20",
+    "risk_rating": "low",
+    "relationship_manager": "RM Umair",
+    "missed_payments": 0,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0053",
+    "name": "Hamza Ahmed",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "ATM cash withdrawal issue"
+    ],
+    "product_holdings": [
+      "term deposit",
+      "current account"
+    ],
+    "contact_log": "2026-01-24",
+    "risk_rating": "low",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 2,
+    "open_complaints": true,
+    "open_complaints_count": 3
+  },
+  {
+    "customer_id": "CUST0054",
+    "name": "Hassan Doe",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "mobile app downtime",
+      "loan processing delay",
+      "branch service delay"
+    ],
+    "product_holdings": [
+      "wealth advisory",
+      "home loan",
+      "insurance"
+    ],
+    "contact_log": "2026-04-18",
+    "risk_rating": "low",
+    "relationship_manager": "RM Nadia",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 2
+  },
+  {
+    "customer_id": "CUST0055",
+    "name": "Mariam Iqbal",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "credit card",
+      "insurance"
+    ],
+    "contact_log": "2026-04-14",
+    "risk_rating": "high",
+    "relationship_manager": "RM Aamir",
+    "missed_payments": 1,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0056",
+    "name": "Mariam Butt",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "delayed inward remittance",
+      "loan processing delay",
+      "ATM cash withdrawal issue"
+    ],
+    "product_holdings": [
+      "auto loan",
+      "wealth advisory",
+      "insurance",
+      "savings"
+    ],
+    "contact_log": "2026-01-17",
+    "risk_rating": "low",
+    "relationship_manager": "RM Bilal",
+    "missed_payments": 2,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0057",
+    "name": "Hamza Ahmed",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "mobile app downtime"
+    ],
+    "product_holdings": [
+      "wealth advisory",
+      "term deposit",
+      "auto loan",
+      "home loan"
+    ],
+    "contact_log": "2026-03-26",
+    "risk_rating": "low",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0058",
+    "name": "Omar Doe",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "delayed inward remittance"
+    ],
+    "product_holdings": [
+      "home loan"
+    ],
+    "contact_log": "2025-12-29",
+    "risk_rating": "low",
+    "relationship_manager": "RM Bilal",
+    "missed_payments": 2,
+    "open_complaints": true,
+    "open_complaints_count": 2
+  },
+  {
+    "customer_id": "CUST0059",
+    "name": "John Shah",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "delayed inward remittance",
+      "mobile app downtime"
+    ],
+    "product_holdings": [
+      "auto loan",
+      "term deposit",
+      "home loan",
+      "credit card"
+    ],
+    "contact_log": "2026-02-20",
+    "risk_rating": "low",
+    "relationship_manager": "RM Sana",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0060",
+    "name": "Omar Iqbal",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "savings",
+      "insurance"
+    ],
+    "contact_log": "2026-02-10",
+    "risk_rating": "low",
+    "relationship_manager": "RM Bilal",
+    "missed_payments": 0,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0061",
+    "name": "Omar Butt",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "unauthorized transaction alert",
+      "delayed inward remittance",
+      "mobile app downtime"
+    ],
+    "product_holdings": [
+      "term deposit",
+      "home loan",
+      "credit card",
+      "wealth advisory"
+    ],
+    "contact_log": "2026-01-05",
+    "risk_rating": "low",
+    "relationship_manager": "RM Nadia",
+    "missed_payments": 4,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0062",
+    "name": "Ahmed Malik",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "current account",
+      "credit card",
+      "insurance",
+      "term deposit"
+    ],
+    "contact_log": "2026-01-04",
+    "risk_rating": "low",
+    "relationship_manager": "RM Aamir",
+    "missed_payments": 5,
+    "open_complaints": true,
+    "open_complaints_count": 2
+  },
+  {
+    "customer_id": "CUST0063",
+    "name": "Ayesha Iqbal",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "branch service delay",
+      "delayed inward remittance"
+    ],
+    "product_holdings": [
+      "savings",
+      "current account",
+      "credit card",
+      "auto loan"
+    ],
+    "contact_log": "2026-02-27",
+    "risk_rating": "high",
+    "relationship_manager": "RM Nadia",
+    "missed_payments": 1,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0064",
+    "name": "Ahmed Hussain",
+    "account_type": "retail",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [
+      "ATM cash withdrawal issue"
+    ],
+    "product_holdings": [
+      "insurance"
+    ],
+    "contact_log": "2026-01-07",
+    "risk_rating": "high",
+    "relationship_manager": "RM Nadia",
+    "missed_payments": 2,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0065",
+    "name": "Imran Hussain",
+    "account_type": "corporate",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "branch service delay",
+      "unauthorized transaction alert"
+    ],
+    "product_holdings": [
+      "insurance",
+      "wealth advisory",
+      "home loan"
+    ],
+    "contact_log": "2026-02-25",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Nadia",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 2
+  },
+  {
+    "customer_id": "CUST0066",
+    "name": "Hamza Ahmed",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "insurance",
+      "credit card",
+      "auto loan"
+    ],
+    "contact_log": "2026-03-19",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Sana",
+    "missed_payments": 3,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0067",
+    "name": "Mariam Malik",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "ATM cash withdrawal issue",
+      "loan processing delay",
+      "branch service delay"
+    ],
+    "product_holdings": [
+      "wealth advisory",
+      "credit card",
+      "current account",
+      "term deposit"
+    ],
+    "contact_log": "2026-03-26",
+    "risk_rating": "high",
+    "relationship_manager": "RM Nadia",
+    "missed_payments": 4,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0068",
+    "name": "Hassan Butt",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "unauthorized transaction alert",
+      "loan processing delay",
+      "credit card charge dispute"
+    ],
+    "product_holdings": [
+      "savings",
+      "current account",
+      "auto loan",
+      "term deposit"
+    ],
+    "contact_log": "2026-01-03",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Aamir",
+    "missed_payments": 3,
+    "open_complaints": true,
+    "open_complaints_count": 2
+  },
+  {
+    "customer_id": "CUST0069",
+    "name": "Omar Butt",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "mobile app downtime"
+    ],
+    "product_holdings": [
+      "auto loan",
+      "credit card",
+      "wealth advisory",
+      "home loan"
+    ],
+    "contact_log": "2026-01-05",
+    "risk_rating": "low",
+    "relationship_manager": "RM Umair",
+    "missed_payments": 3,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0070",
+    "name": "Omar Tariq",
+    "account_type": "corporate",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "loan processing delay",
+      "branch service delay",
+      "mobile app downtime"
+    ],
+    "product_holdings": [
+      "home loan"
+    ],
+    "contact_log": "2025-12-28",
+    "risk_rating": "low",
+    "relationship_manager": "RM Bilal",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0071",
+    "name": "Ali Khan",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "credit card",
+      "term deposit",
+      "wealth advisory",
+      "savings"
+    ],
+    "contact_log": "2026-01-13",
+    "risk_rating": "low",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0072",
+    "name": "Usman Malik",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "credit card charge dispute"
+    ],
+    "product_holdings": [
+      "current account",
+      "auto loan"
+    ],
+    "contact_log": "2026-02-04",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Nadia",
+    "missed_payments": 1,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0073",
+    "name": "Ahmed Raza",
+    "account_type": "corporate",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "unauthorized transaction alert",
+      "mobile app downtime"
+    ],
+    "product_holdings": [
+      "auto loan",
+      "term deposit",
+      "wealth advisory",
+      "current account"
+    ],
+    "contact_log": "2026-03-11",
+    "risk_rating": "high",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 1,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0074",
+    "name": "Hassan Sheikh",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "delayed inward remittance"
+    ],
+    "product_holdings": [
+      "current account",
+      "wealth advisory",
+      "home loan",
+      "auto loan"
+    ],
+    "contact_log": "2026-03-18",
+    "risk_rating": "high",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 2
+  },
+  {
+    "customer_id": "CUST0075",
+    "name": "Sarah Khan",
+    "account_type": "retail",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "auto loan",
+      "insurance",
+      "current account",
+      "wealth advisory"
+    ],
+    "contact_log": "2026-03-27",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Sana",
+    "missed_payments": 1,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0076",
+    "name": "Hamza Raza",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "unauthorized transaction alert"
+    ],
+    "product_holdings": [
+      "savings"
+    ],
+    "contact_log": "2026-04-20",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Umair",
+    "missed_payments": 3,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0077",
+    "name": "Hamza Raza",
+    "account_type": "retail",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [
+      "credit card charge dispute"
+    ],
+    "product_holdings": [
+      "auto loan",
+      "insurance",
+      "current account"
+    ],
+    "contact_log": "2026-01-11",
+    "risk_rating": "low",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 0,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0078",
+    "name": "Hamza Shah",
+    "account_type": "corporate",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "loan processing delay"
+    ],
+    "product_holdings": [
+      "term deposit",
+      "savings",
+      "home loan",
+      "insurance"
+    ],
+    "contact_log": "2026-04-09",
+    "risk_rating": "low",
+    "relationship_manager": "RM Umair",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0079",
+    "name": "Mariam Shah",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "mobile app downtime",
+      "unauthorized transaction alert"
+    ],
+    "product_holdings": [
+      "wealth advisory",
+      "savings"
+    ],
+    "contact_log": "2026-03-14",
+    "risk_rating": "high",
+    "relationship_manager": "RM Bilal",
+    "missed_payments": 1,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0080",
+    "name": "Imran Butt",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "mobile app downtime",
+      "credit card charge dispute",
+      "loan processing delay"
+    ],
+    "product_holdings": [
+      "auto loan"
+    ],
+    "contact_log": "2026-04-12",
+    "risk_rating": "low",
+    "relationship_manager": "RM Sana",
+    "missed_payments": 1,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0081",
+    "name": "Hina Iqbal",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "branch service delay",
+      "unauthorized transaction alert",
+      "credit card charge dispute"
+    ],
+    "product_holdings": [
+      "current account",
+      "insurance",
+      "home loan",
+      "auto loan"
+    ],
+    "contact_log": "2026-04-20",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Bilal",
+    "missed_payments": 2,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0082",
+    "name": "Fatima Butt",
+    "account_type": "retail",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [
+      "branch service delay",
+      "unauthorized transaction alert"
+    ],
+    "product_holdings": [
+      "savings",
+      "home loan",
+      "credit card"
+    ],
+    "contact_log": "2026-01-06",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Aamir",
+    "missed_payments": 4,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0083",
+    "name": "Sarah Shah",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "credit card charge dispute",
+      "loan processing delay"
+    ],
+    "product_holdings": [
+      "current account",
+      "insurance"
+    ],
+    "contact_log": "2026-03-29",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Bilal",
+    "missed_payments": 2,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0084",
+    "name": "Usman Ahmed",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "credit card charge dispute"
+    ],
+    "product_holdings": [
+      "credit card",
+      "savings",
+      "term deposit"
+    ],
+    "contact_log": "2026-04-08",
+    "risk_rating": "low",
+    "relationship_manager": "RM Bilal",
+    "missed_payments": 4,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0085",
+    "name": "Mariam Butt",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "branch service delay",
+      "mobile app downtime",
+      "unauthorized transaction alert"
+    ],
+    "product_holdings": [
+      "wealth advisory",
+      "insurance",
+      "credit card",
+      "auto loan"
+    ],
+    "contact_log": "2026-02-26",
+    "risk_rating": "low",
+    "relationship_manager": "RM Sana",
+    "missed_payments": 0,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0086",
+    "name": "Imran Raza",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "unauthorized transaction alert",
+      "mobile app downtime",
+      "loan processing delay"
+    ],
+    "product_holdings": [
+      "insurance",
+      "home loan",
+      "term deposit",
+      "savings"
+    ],
+    "contact_log": "2026-04-15",
+    "risk_rating": "high",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 4,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0087",
+    "name": "Hina Butt",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "delayed inward remittance",
+      "branch service delay"
+    ],
+    "product_holdings": [
+      "wealth advisory",
+      "auto loan",
+      "insurance"
+    ],
+    "contact_log": "2026-01-13",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Umair",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0088",
+    "name": "Hassan Malik",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "credit card charge dispute",
+      "delayed inward remittance",
+      "ATM cash withdrawal issue"
+    ],
+    "product_holdings": [
+      "insurance",
+      "home loan",
+      "term deposit",
+      "savings"
+    ],
+    "contact_log": "2026-03-15",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 3,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0089",
+    "name": "Ahmed Khan",
+    "account_type": "corporate",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "insurance"
+    ],
+    "contact_log": "2026-01-11",
+    "risk_rating": "low",
+    "relationship_manager": "RM Aamir",
+    "missed_payments": 1,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0090",
+    "name": "Hassan Butt",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "loan processing delay",
+      "unauthorized transaction alert"
+    ],
+    "product_holdings": [
+      "savings",
+      "credit card",
+      "auto loan",
+      "insurance"
+    ],
+    "contact_log": "2026-02-10",
+    "risk_rating": "low",
+    "relationship_manager": "RM Bilal",
+    "missed_payments": 0,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0091",
+    "name": "John Sheikh",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "mobile app downtime",
+      "ATM cash withdrawal issue"
+    ],
+    "product_holdings": [
+      "insurance",
+      "wealth advisory"
+    ],
+    "contact_log": "2026-02-05",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Sana",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 2
+  },
+  {
+    "customer_id": "CUST0092",
+    "name": "Ayesha Doe",
+    "account_type": "retail",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [
+      "ATM cash withdrawal issue"
+    ],
+    "product_holdings": [
+      "term deposit",
+      "credit card",
+      "savings"
+    ],
+    "contact_log": "2026-02-11",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Aamir",
+    "missed_payments": 4,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0093",
+    "name": "Hamza Khan",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "delayed inward remittance"
+    ],
+    "product_holdings": [
+      "wealth advisory",
+      "credit card",
+      "current account",
+      "insurance"
+    ],
+    "contact_log": "2026-01-15",
+    "risk_rating": "high",
+    "relationship_manager": "RM Sana",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0094",
+    "name": "Imran Sheikh",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "wealth advisory",
+      "term deposit",
+      "home loan"
+    ],
+    "contact_log": "2026-02-27",
+    "risk_rating": "low",
+    "relationship_manager": "RM Bilal",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0095",
+    "name": "Hina Sheikh",
+    "account_type": "corporate",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "branch service delay",
+      "unauthorized transaction alert",
+      "ATM cash withdrawal issue"
+    ],
+    "product_holdings": [
+      "home loan"
+    ],
+    "contact_log": "2026-04-17",
+    "risk_rating": "low",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 1,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0096",
+    "name": "Sadia Malik",
+    "account_type": "corporate",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "wealth advisory"
+    ],
+    "contact_log": "2026-04-02",
+    "risk_rating": "low",
+    "relationship_manager": "RM Sana",
+    "missed_payments": 3,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0097",
+    "name": "Zain Butt",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "savings",
+      "home loan",
+      "wealth advisory",
+      "insurance"
+    ],
+    "contact_log": "2026-01-04",
+    "risk_rating": "low",
+    "relationship_manager": "RM Nadia",
+    "missed_payments": 4,
+    "open_complaints": true,
+    "open_complaints_count": 2
+  },
+  {
+    "customer_id": "CUST0098",
+    "name": "Imran Khan",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "credit card",
+      "insurance",
+      "auto loan"
+    ],
+    "contact_log": "2026-04-13",
+    "risk_rating": "low",
+    "relationship_manager": "RM Aamir",
+    "missed_payments": 1,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0099",
+    "name": "Ayesha Butt",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "unauthorized transaction alert",
+      "ATM cash withdrawal issue"
+    ],
+    "product_holdings": [
+      "term deposit",
+      "insurance"
+    ],
+    "contact_log": "2026-02-18",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Sana",
+    "missed_payments": 1,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0100",
+    "name": "Hamza Hussain",
+    "account_type": "retail",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [
+      "credit card charge dispute"
+    ],
+    "product_holdings": [
+      "credit card"
+    ],
+    "contact_log": "2026-04-02",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Umair",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0101",
+    "name": "Ahmed Raza",
+    "account_type": "retail",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [
+      "unauthorized transaction alert",
+      "branch service delay",
+      "loan processing delay"
+    ],
+    "product_holdings": [
+      "term deposit",
+      "current account",
+      "home loan"
+    ],
+    "contact_log": "2026-02-27",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 2,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0102",
+    "name": "Usman Iqbal",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "term deposit"
+    ],
+    "contact_log": "2026-04-15",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Aamir",
+    "missed_payments": 0,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0103",
+    "name": "John Doe",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "home loan",
+      "credit card",
+      "auto loan",
+      "wealth advisory"
+    ],
+    "contact_log": "2026-04-17",
+    "risk_rating": "low",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 1,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0104",
+    "name": "Zain Iqbal",
+    "account_type": "corporate",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "delayed inward remittance",
+      "branch service delay",
+      "unauthorized transaction alert"
+    ],
+    "product_holdings": [
+      "term deposit",
+      "credit card"
+    ],
+    "contact_log": "2026-03-06",
+    "risk_rating": "low",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 2,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0105",
+    "name": "Usman Doe",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "mobile app downtime",
+      "branch service delay"
+    ],
+    "product_holdings": [
+      "auto loan",
+      "credit card",
+      "term deposit",
+      "wealth advisory"
+    ],
+    "contact_log": "2026-03-13",
+    "risk_rating": "low",
+    "relationship_manager": "RM Umair",
+    "missed_payments": 2,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0106",
+    "name": "Usman Doe",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "credit card charge dispute",
+      "branch service delay",
+      "mobile app downtime"
+    ],
+    "product_holdings": [
+      "insurance",
+      "term deposit",
+      "credit card"
+    ],
+    "contact_log": "2026-01-29",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Umair",
+    "missed_payments": 5,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0107",
+    "name": "Sarah Raza",
+    "account_type": "corporate",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [
+      "mobile app downtime",
+      "ATM cash withdrawal issue"
+    ],
+    "product_holdings": [
+      "credit card",
+      "current account",
+      "wealth advisory"
+    ],
+    "contact_log": "2026-03-31",
+    "risk_rating": "low",
+    "relationship_manager": "RM Bilal",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0108",
+    "name": "Ayesha Doe",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "credit card",
+      "auto loan",
+      "home loan"
+    ],
+    "contact_log": "2026-04-01",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Sana",
+    "missed_payments": 3,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0109",
+    "name": "Fatima Iqbal",
+    "account_type": "corporate",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "delayed inward remittance"
+    ],
+    "product_holdings": [
+      "wealth advisory",
+      "current account",
+      "auto loan"
+    ],
+    "contact_log": "2026-01-11",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Bilal",
+    "missed_payments": 1,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0110",
+    "name": "Ayesha Iqbal",
+    "account_type": "retail",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [
+      "loan processing delay",
+      "delayed inward remittance"
+    ],
+    "product_holdings": [
+      "credit card",
+      "insurance",
+      "current account",
+      "auto loan"
+    ],
+    "contact_log": "2026-04-18",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 5,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0111",
+    "name": "Usman Malik",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "mobile app downtime",
+      "credit card charge dispute"
+    ],
+    "product_holdings": [
+      "wealth advisory",
+      "auto loan",
+      "current account"
+    ],
+    "contact_log": "2026-04-13",
+    "risk_rating": "high",
+    "relationship_manager": "RM Bilal",
+    "missed_payments": 4,
+    "open_complaints": true,
+    "open_complaints_count": 2
+  },
+  {
+    "customer_id": "CUST0112",
+    "name": "Hassan Butt",
+    "account_type": "corporate",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [
+      "branch service delay",
+      "ATM cash withdrawal issue",
+      "credit card charge dispute"
+    ],
+    "product_holdings": [
+      "current account",
+      "credit card",
+      "wealth advisory",
+      "savings"
+    ],
+    "contact_log": "2026-01-07",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 5,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0113",
+    "name": "Ali Iqbal",
+    "account_type": "corporate",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "loan processing delay"
+    ],
+    "product_holdings": [
+      "wealth advisory",
+      "auto loan",
+      "savings",
+      "term deposit"
+    ],
+    "contact_log": "2026-03-28",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Sana",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 2
+  },
+  {
+    "customer_id": "CUST0114",
+    "name": "Fatima Malik",
+    "account_type": "corporate",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "ATM cash withdrawal issue"
+    ],
+    "product_holdings": [
+      "savings"
+    ],
+    "contact_log": "2026-02-02",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Nadia",
+    "missed_payments": 1,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0115",
+    "name": "Ali Sheikh",
+    "account_type": "retail",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [
+      "unauthorized transaction alert"
+    ],
+    "product_holdings": [
+      "auto loan",
+      "home loan"
+    ],
+    "contact_log": "2026-03-10",
+    "risk_rating": "low",
+    "relationship_manager": "RM Nadia",
+    "missed_payments": 1,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0116",
+    "name": "Hassan Iqbal",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "wealth advisory",
+      "savings",
+      "term deposit",
+      "home loan"
+    ],
+    "contact_log": "2026-01-19",
+    "risk_rating": "low",
+    "relationship_manager": "RM Aamir",
+    "missed_payments": 1,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0117",
+    "name": "Ayesha Tariq",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "credit card charge dispute",
+      "mobile app downtime"
+    ],
+    "product_holdings": [
+      "term deposit",
+      "insurance",
+      "wealth advisory"
+    ],
+    "contact_log": "2026-02-24",
+    "risk_rating": "high",
+    "relationship_manager": "RM Nadia",
+    "missed_payments": 2,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0118",
+    "name": "Zain Ahmed",
+    "account_type": "retail",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [
+      "mobile app downtime",
+      "ATM cash withdrawal issue",
+      "credit card charge dispute"
+    ],
+    "product_holdings": [
+      "home loan"
+    ],
+    "contact_log": "2026-03-15",
+    "risk_rating": "high",
+    "relationship_manager": "RM Sana",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0119",
+    "name": "Hassan Iqbal",
+    "account_type": "retail",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [
+      "ATM cash withdrawal issue"
+    ],
+    "product_holdings": [
+      "savings",
+      "insurance",
+      "term deposit"
+    ],
+    "contact_log": "2026-04-09",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Nadia",
+    "missed_payments": 1,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0120",
+    "name": "Sarah Butt",
+    "account_type": "corporate",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "delayed inward remittance"
+    ],
+    "product_holdings": [
+      "term deposit",
+      "insurance",
+      "auto loan",
+      "credit card"
+    ],
+    "contact_log": "2026-01-21",
+    "risk_rating": "low",
+    "relationship_manager": "RM Nadia",
+    "missed_payments": 4,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0121",
+    "name": "Mariam Malik",
+    "account_type": "retail",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "auto loan",
+      "credit card",
+      "home loan"
+    ],
+    "contact_log": "2026-04-03",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 1,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0122",
+    "name": "Hassan Shah",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "ATM cash withdrawal issue",
+      "unauthorized transaction alert",
+      "mobile app downtime"
+    ],
+    "product_holdings": [
+      "insurance"
+    ],
+    "contact_log": "2026-01-12",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Bilal",
+    "missed_payments": 4,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0123",
+    "name": "Sarah Tariq",
+    "account_type": "corporate",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "current account",
+      "wealth advisory"
+    ],
+    "contact_log": "2026-03-09",
+    "risk_rating": "low",
+    "relationship_manager": "RM Sana",
+    "missed_payments": 2,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0124",
+    "name": "Hassan Tariq",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "loan processing delay",
+      "mobile app downtime",
+      "branch service delay"
+    ],
+    "product_holdings": [
+      "term deposit",
+      "home loan"
+    ],
+    "contact_log": "2026-03-20",
+    "risk_rating": "low",
+    "relationship_manager": "RM Aamir",
+    "missed_payments": 1,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0125",
+    "name": "Fatima Sheikh",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "auto loan",
+      "term deposit",
+      "home loan"
+    ],
+    "contact_log": "2026-03-19",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Nadia",
+    "missed_payments": 1,
+    "open_complaints": true,
+    "open_complaints_count": 2
+  },
+  {
+    "customer_id": "CUST0126",
+    "name": "Hamza Iqbal",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "mobile app downtime",
+      "unauthorized transaction alert",
+      "ATM cash withdrawal issue"
+    ],
+    "product_holdings": [
+      "current account",
+      "auto loan",
+      "insurance"
+    ],
+    "contact_log": "2026-01-06",
+    "risk_rating": "low",
+    "relationship_manager": "RM Umair",
+    "missed_payments": 0,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0127",
+    "name": "Sarah Raza",
+    "account_type": "corporate",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "credit card",
+      "current account"
+    ],
+    "contact_log": "2026-04-21",
+    "risk_rating": "low",
+    "relationship_manager": "RM Sana",
+    "missed_payments": 3,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0128",
+    "name": "Hina Raza",
+    "account_type": "retail",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "auto loan"
+    ],
+    "contact_log": "2026-02-16",
+    "risk_rating": "low",
+    "relationship_manager": "RM Nadia",
+    "missed_payments": 2,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0129",
+    "name": "Omar Sheikh",
+    "account_type": "corporate",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "delayed inward remittance",
+      "unauthorized transaction alert",
+      "branch service delay"
+    ],
+    "product_holdings": [
+      "credit card",
+      "insurance",
+      "auto loan"
+    ],
+    "contact_log": "2026-04-01",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Bilal",
+    "missed_payments": 5,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0130",
+    "name": "Zain Hussain",
+    "account_type": "retail",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [
+      "ATM cash withdrawal issue"
+    ],
+    "product_holdings": [
+      "credit card",
+      "wealth advisory"
+    ],
+    "contact_log": "2026-03-11",
+    "risk_rating": "high",
+    "relationship_manager": "RM Sana",
+    "missed_payments": 0,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0131",
+    "name": "Ayesha Sheikh",
+    "account_type": "corporate",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [
+      "credit card charge dispute",
+      "unauthorized transaction alert"
+    ],
+    "product_holdings": [
+      "current account",
+      "auto loan",
+      "term deposit"
+    ],
+    "contact_log": "2026-02-09",
+    "risk_rating": "low",
+    "relationship_manager": "RM Umair",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0132",
+    "name": "Ali Tariq",
+    "account_type": "retail",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "current account"
+    ],
+    "contact_log": "2026-01-16",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Umair",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 2
+  },
+  {
+    "customer_id": "CUST0133",
+    "name": "Hamza Raza",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "unauthorized transaction alert",
+      "ATM cash withdrawal issue"
+    ],
+    "product_holdings": [
+      "home loan",
+      "insurance",
+      "term deposit",
+      "wealth advisory"
+    ],
+    "contact_log": "2026-04-15",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Bilal",
+    "missed_payments": 2,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0134",
+    "name": "Sarah Khan",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "loan processing delay",
+      "unauthorized transaction alert"
+    ],
+    "product_holdings": [
+      "term deposit",
+      "home loan",
+      "current account"
+    ],
+    "contact_log": "2026-02-18",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0135",
+    "name": "Hina Hussain",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "insurance",
+      "wealth advisory",
+      "auto loan"
+    ],
+    "contact_log": "2026-01-04",
+    "risk_rating": "high",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 1,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0136",
+    "name": "Hina Shah",
+    "account_type": "corporate",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "delayed inward remittance",
+      "ATM cash withdrawal issue",
+      "loan processing delay"
+    ],
+    "product_holdings": [
+      "current account"
+    ],
+    "contact_log": "2026-02-25",
+    "risk_rating": "high",
+    "relationship_manager": "RM Bilal",
+    "missed_payments": 0,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0137",
+    "name": "Ayesha Iqbal",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "ATM cash withdrawal issue",
+      "branch service delay",
+      "mobile app downtime"
+    ],
+    "product_holdings": [
+      "insurance"
+    ],
+    "contact_log": "2026-01-21",
+    "risk_rating": "low",
+    "relationship_manager": "RM Nadia",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0138",
+    "name": "Ahmed Doe",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "mobile app downtime",
+      "delayed inward remittance"
+    ],
+    "product_holdings": [
+      "auto loan",
+      "insurance",
+      "wealth advisory",
+      "term deposit"
+    ],
+    "contact_log": "2026-04-12",
+    "risk_rating": "low",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 2,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0139",
+    "name": "Sadia Khan",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "branch service delay",
+      "mobile app downtime",
+      "unauthorized transaction alert"
+    ],
+    "product_holdings": [
+      "credit card"
+    ],
+    "contact_log": "2026-01-12",
+    "risk_rating": "low",
+    "relationship_manager": "RM Nadia",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0140",
+    "name": "John Raza",
+    "account_type": "retail",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [
+      "credit card charge dispute",
+      "delayed inward remittance"
+    ],
+    "product_holdings": [
+      "term deposit",
+      "auto loan",
+      "insurance"
+    ],
+    "contact_log": "2026-01-24",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Nadia",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 2
+  },
+  {
+    "customer_id": "CUST0141",
+    "name": "Hamza Tariq",
+    "account_type": "corporate",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "loan processing delay",
+      "unauthorized transaction alert"
+    ],
+    "product_holdings": [
+      "wealth advisory"
+    ],
+    "contact_log": "2026-01-14",
+    "risk_rating": "high",
+    "relationship_manager": "RM Sana",
+    "missed_payments": 2,
+    "open_complaints": true,
+    "open_complaints_count": 3
+  },
+  {
+    "customer_id": "CUST0142",
+    "name": "Fatima Ahmed",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "credit card charge dispute",
+      "unauthorized transaction alert",
+      "loan processing delay"
+    ],
+    "product_holdings": [
+      "current account"
+    ],
+    "contact_log": "2026-02-27",
+    "risk_rating": "low",
+    "relationship_manager": "RM Bilal",
+    "missed_payments": 2,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0143",
+    "name": "Hassan Tariq",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "loan processing delay",
+      "unauthorized transaction alert",
+      "mobile app downtime"
+    ],
+    "product_holdings": [
+      "home loan",
+      "auto loan"
+    ],
+    "contact_log": "2026-02-22",
+    "risk_rating": "low",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 1,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0144",
+    "name": "John Iqbal",
+    "account_type": "corporate",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "branch service delay",
+      "delayed inward remittance"
+    ],
+    "product_holdings": [
+      "home loan",
+      "credit card"
+    ],
+    "contact_log": "2026-03-27",
+    "risk_rating": "high",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 1,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0145",
+    "name": "John Malik",
+    "account_type": "corporate",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "ATM cash withdrawal issue",
+      "branch service delay",
+      "loan processing delay"
+    ],
+    "product_holdings": [
+      "current account",
+      "auto loan",
+      "term deposit"
+    ],
+    "contact_log": "2025-12-31",
+    "risk_rating": "high",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 2,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0146",
+    "name": "Sadia Raza",
+    "account_type": "corporate",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "wealth advisory",
+      "term deposit",
+      "credit card"
+    ],
+    "contact_log": "2026-03-28",
+    "risk_rating": "low",
+    "relationship_manager": "RM Sana",
+    "missed_payments": 0,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0147",
+    "name": "Omar Hussain",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "credit card charge dispute"
+    ],
+    "product_holdings": [
+      "home loan"
+    ],
+    "contact_log": "2026-04-18",
+    "risk_rating": "low",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 0,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0148",
+    "name": "Hassan Iqbal",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "delayed inward remittance"
+    ],
+    "product_holdings": [
+      "wealth advisory",
+      "term deposit",
+      "current account",
+      "credit card"
+    ],
+    "contact_log": "2026-02-01",
+    "risk_rating": "low",
+    "relationship_manager": "RM Aamir",
+    "missed_payments": 3,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0149",
+    "name": "Ayesha Ahmed",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "insurance",
+      "wealth advisory"
+    ],
+    "contact_log": "2026-01-07",
+    "risk_rating": "low",
+    "relationship_manager": "RM Nadia",
+    "missed_payments": 3,
+    "open_complaints": true,
+    "open_complaints_count": 2
+  },
+  {
+    "customer_id": "CUST0150",
+    "name": "Mariam Sheikh",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "auto loan"
+    ],
+    "contact_log": "2026-04-11",
+    "risk_rating": "high",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 4,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0151",
+    "name": "Ayesha Raza",
+    "account_type": "retail",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [
+      "loan processing delay"
+    ],
+    "product_holdings": [
+      "auto loan",
+      "current account",
+      "savings",
+      "credit card"
+    ],
+    "contact_log": "2026-02-01",
+    "risk_rating": "low",
+    "relationship_manager": "RM Bilal",
+    "missed_payments": 1,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0152",
+    "name": "Hina Tariq",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "credit card charge dispute"
+    ],
+    "product_holdings": [
+      "insurance",
+      "auto loan",
+      "credit card",
+      "savings"
+    ],
+    "contact_log": "2026-04-12",
+    "risk_rating": "low",
+    "relationship_manager": "RM Bilal",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0153",
+    "name": "Hassan Hussain",
+    "account_type": "retail",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [
+      "loan processing delay",
+      "ATM cash withdrawal issue",
+      "unauthorized transaction alert"
+    ],
+    "product_holdings": [
+      "savings",
+      "credit card",
+      "term deposit"
+    ],
+    "contact_log": "2026-04-17",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Nadia",
+    "missed_payments": 0,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0154",
+    "name": "Fatima Doe",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "unauthorized transaction alert",
+      "mobile app downtime"
+    ],
+    "product_holdings": [
+      "term deposit",
+      "auto loan",
+      "current account"
+    ],
+    "contact_log": "2026-02-22",
+    "risk_rating": "low",
+    "relationship_manager": "RM Umair",
+    "missed_payments": 1,
+    "open_complaints": true,
+    "open_complaints_count": 2
+  },
+  {
+    "customer_id": "CUST0155",
+    "name": "Imran Shah",
+    "account_type": "corporate",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "loan processing delay"
+    ],
+    "product_holdings": [
+      "current account",
+      "auto loan"
+    ],
+    "contact_log": "2026-01-24",
+    "risk_rating": "low",
+    "relationship_manager": "RM Sana",
+    "missed_payments": 3,
+    "open_complaints": true,
+    "open_complaints_count": 2
+  },
+  {
+    "customer_id": "CUST0156",
+    "name": "Fatima Sheikh",
+    "account_type": "retail",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [
+      "credit card charge dispute"
+    ],
+    "product_holdings": [
+      "wealth advisory",
+      "savings",
+      "term deposit"
+    ],
+    "contact_log": "2026-02-21",
+    "risk_rating": "low",
+    "relationship_manager": "RM Sana",
+    "missed_payments": 4,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0157",
+    "name": "Hamza Ahmed",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "auto loan",
+      "term deposit",
+      "savings",
+      "home loan"
+    ],
+    "contact_log": "2026-01-19",
+    "risk_rating": "low",
+    "relationship_manager": "RM Aamir",
+    "missed_payments": 0,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0158",
+    "name": "Sarah Doe",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "savings",
+      "credit card",
+      "home loan",
+      "current account"
+    ],
+    "contact_log": "2026-01-16",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Umair",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 3
+  },
+  {
+    "customer_id": "CUST0159",
+    "name": "Ayesha Shah",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "delayed inward remittance",
+      "mobile app downtime",
+      "branch service delay"
+    ],
+    "product_holdings": [
+      "term deposit",
+      "savings"
+    ],
+    "contact_log": "2026-03-05",
+    "risk_rating": "low",
+    "relationship_manager": "RM Umair",
+    "missed_payments": 5,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0160",
+    "name": "Imran Khan",
+    "account_type": "corporate",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [
+      "unauthorized transaction alert",
+      "loan processing delay",
+      "branch service delay"
+    ],
+    "product_holdings": [
+      "insurance",
+      "wealth advisory",
+      "current account",
+      "term deposit"
+    ],
+    "contact_log": "2026-04-05",
+    "risk_rating": "low",
+    "relationship_manager": "RM Umair",
+    "missed_payments": 3,
+    "open_complaints": true,
+    "open_complaints_count": 3
+  },
+  {
+    "customer_id": "CUST0161",
+    "name": "Ahmed Sheikh",
+    "account_type": "corporate",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "home loan",
+      "savings"
+    ],
+    "contact_log": "2026-04-20",
+    "risk_rating": "low",
+    "relationship_manager": "RM Umair",
+    "missed_payments": 2,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0162",
+    "name": "John Iqbal",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "branch service delay"
+    ],
+    "product_holdings": [
+      "savings",
+      "current account"
+    ],
+    "contact_log": "2026-03-26",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Umair",
+    "missed_payments": 3,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0163",
+    "name": "Hamza Iqbal",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "ATM cash withdrawal issue"
+    ],
+    "product_holdings": [
+      "home loan",
+      "wealth advisory"
+    ],
+    "contact_log": "2026-04-17",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Sana",
+    "missed_payments": 3,
+    "open_complaints": true,
+    "open_complaints_count": 2
+  },
+  {
+    "customer_id": "CUST0164",
+    "name": "Hamza Malik",
+    "account_type": "corporate",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [
+      "mobile app downtime",
+      "ATM cash withdrawal issue",
+      "delayed inward remittance"
+    ],
+    "product_holdings": [
+      "insurance",
+      "home loan",
+      "current account"
+    ],
+    "contact_log": "2026-04-01",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Nadia",
+    "missed_payments": 2,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0165",
+    "name": "Fatima Khan",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "mobile app downtime",
+      "branch service delay",
+      "delayed inward remittance"
+    ],
+    "product_holdings": [
+      "credit card",
+      "home loan",
+      "current account",
+      "wealth advisory"
+    ],
+    "contact_log": "2026-02-01",
+    "risk_rating": "low",
+    "relationship_manager": "RM Nadia",
+    "missed_payments": 4,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0166",
+    "name": "Fatima Sheikh",
+    "account_type": "corporate",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "delayed inward remittance",
+      "unauthorized transaction alert"
+    ],
+    "product_holdings": [
+      "current account"
+    ],
+    "contact_log": "2026-01-22",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Bilal",
+    "missed_payments": 3,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0167",
+    "name": "Ahmed Raza",
+    "account_type": "retail",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "home loan",
+      "term deposit"
+    ],
+    "contact_log": "2025-12-28",
+    "risk_rating": "low",
+    "relationship_manager": "RM Sana",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 3
+  },
+  {
+    "customer_id": "CUST0168",
+    "name": "John Raza",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "delayed inward remittance",
+      "loan processing delay"
+    ],
+    "product_holdings": [
+      "auto loan",
+      "credit card",
+      "insurance"
+    ],
+    "contact_log": "2026-02-24",
+    "risk_rating": "low",
+    "relationship_manager": "RM Umair",
+    "missed_payments": 0,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0169",
+    "name": "John Sheikh",
+    "account_type": "retail",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [
+      "mobile app downtime",
+      "branch service delay",
+      "credit card charge dispute"
+    ],
+    "product_holdings": [
+      "savings",
+      "credit card"
+    ],
+    "contact_log": "2026-02-09",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 4,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0170",
+    "name": "Sadia Raza",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "branch service delay",
+      "unauthorized transaction alert",
+      "ATM cash withdrawal issue"
+    ],
+    "product_holdings": [
+      "wealth advisory",
+      "term deposit",
+      "insurance"
+    ],
+    "contact_log": "2026-02-25",
+    "risk_rating": "low",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 1,
+    "open_complaints": true,
+    "open_complaints_count": 2
+  },
+  {
+    "customer_id": "CUST0171",
+    "name": "Usman Tariq",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "current account"
+    ],
+    "contact_log": "2026-04-18",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Nadia",
+    "missed_payments": 1,
+    "open_complaints": true,
+    "open_complaints_count": 2
+  },
+  {
+    "customer_id": "CUST0172",
+    "name": "Zain Raza",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "branch service delay"
+    ],
+    "product_holdings": [
+      "term deposit",
+      "savings",
+      "auto loan",
+      "wealth advisory"
+    ],
+    "contact_log": "2026-01-30",
+    "risk_rating": "low",
+    "relationship_manager": "RM Aamir",
+    "missed_payments": 0,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0173",
+    "name": "Ayesha Hussain",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "mobile app downtime",
+      "branch service delay"
+    ],
+    "product_holdings": [
+      "credit card",
+      "savings",
+      "insurance",
+      "auto loan"
+    ],
+    "contact_log": "2026-03-31",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0174",
+    "name": "Usman Butt",
+    "account_type": "corporate",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "delayed inward remittance",
+      "branch service delay",
+      "credit card charge dispute"
+    ],
+    "product_holdings": [
+      "auto loan",
+      "term deposit"
+    ],
+    "contact_log": "2026-01-31",
+    "risk_rating": "high",
+    "relationship_manager": "RM Umair",
+    "missed_payments": 1,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0175",
+    "name": "Ahmed Raza",
+    "account_type": "corporate",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "credit card"
+    ],
+    "contact_log": "2026-01-06",
+    "risk_rating": "low",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 1,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0176",
+    "name": "Sadia Sheikh",
+    "account_type": "retail",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "home loan",
+      "insurance"
+    ],
+    "contact_log": "2026-02-23",
+    "risk_rating": "low",
+    "relationship_manager": "RM Aamir",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0177",
+    "name": "Ayesha Malik",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "loan processing delay"
+    ],
+    "product_holdings": [
+      "savings",
+      "current account",
+      "auto loan"
+    ],
+    "contact_log": "2025-12-27",
+    "risk_rating": "low",
+    "relationship_manager": "RM Bilal",
+    "missed_payments": 1,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0178",
+    "name": "Sadia Khan",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "delayed inward remittance",
+      "unauthorized transaction alert"
+    ],
+    "product_holdings": [
+      "current account",
+      "auto loan"
+    ],
+    "contact_log": "2026-04-18",
+    "risk_rating": "low",
+    "relationship_manager": "RM Bilal",
+    "missed_payments": 4,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0179",
+    "name": "Hassan Shah",
+    "account_type": "corporate",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "loan processing delay",
+      "ATM cash withdrawal issue",
+      "mobile app downtime"
+    ],
+    "product_holdings": [
+      "wealth advisory",
+      "home loan",
+      "current account"
+    ],
+    "contact_log": "2026-03-07",
+    "risk_rating": "low",
+    "relationship_manager": "RM Umair",
+    "missed_payments": 3,
+    "open_complaints": true,
+    "open_complaints_count": 3
+  },
+  {
+    "customer_id": "CUST0180",
+    "name": "Hamza Doe",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "unauthorized transaction alert"
+    ],
+    "product_holdings": [
+      "current account"
+    ],
+    "contact_log": "2026-03-07",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Umair",
+    "missed_payments": 3,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0181",
+    "name": "Ayesha Malik",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "delayed inward remittance",
+      "ATM cash withdrawal issue"
+    ],
+    "product_holdings": [
+      "current account",
+      "wealth advisory",
+      "savings"
+    ],
+    "contact_log": "2026-02-26",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Sana",
+    "missed_payments": 1,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0182",
+    "name": "Hina Malik",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "loan processing delay",
+      "delayed inward remittance"
+    ],
+    "product_holdings": [
+      "auto loan"
+    ],
+    "contact_log": "2026-01-15",
+    "risk_rating": "low",
+    "relationship_manager": "RM Sana",
+    "missed_payments": 1,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0183",
+    "name": "Ahmed Doe",
+    "account_type": "corporate",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [
+      "credit card charge dispute",
+      "loan processing delay",
+      "ATM cash withdrawal issue"
+    ],
+    "product_holdings": [
+      "auto loan",
+      "home loan",
+      "current account"
+    ],
+    "contact_log": "2026-02-28",
+    "risk_rating": "low",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 2,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0184",
+    "name": "Hina Khan",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "branch service delay",
+      "loan processing delay",
+      "credit card charge dispute"
+    ],
+    "product_holdings": [
+      "current account",
+      "wealth advisory",
+      "credit card",
+      "savings"
+    ],
+    "contact_log": "2026-01-07",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 0,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0185",
+    "name": "Ayesha Malik",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "ATM cash withdrawal issue"
+    ],
+    "product_holdings": [
+      "home loan",
+      "wealth advisory",
+      "credit card"
+    ],
+    "contact_log": "2026-03-15",
+    "risk_rating": "low",
+    "relationship_manager": "RM Umair",
+    "missed_payments": 4,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0186",
+    "name": "Mariam Shah",
+    "account_type": "retail",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [
+      "loan processing delay",
+      "delayed inward remittance"
+    ],
+    "product_holdings": [
+      "current account",
+      "auto loan",
+      "wealth advisory"
+    ],
+    "contact_log": "2026-04-01",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Sana",
+    "missed_payments": 3,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0187",
+    "name": "Omar Raza",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "loan processing delay",
+      "unauthorized transaction alert"
+    ],
+    "product_holdings": [
+      "insurance"
+    ],
+    "contact_log": "2026-04-07",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Bilal",
+    "missed_payments": 5,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0188",
+    "name": "Sadia Shah",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "branch service delay",
+      "delayed inward remittance",
+      "loan processing delay"
+    ],
+    "product_holdings": [
+      "insurance",
+      "auto loan",
+      "savings",
+      "credit card"
+    ],
+    "contact_log": "2026-02-07",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Aamir",
+    "missed_payments": 1,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0189",
+    "name": "Ali Butt",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "term deposit",
+      "insurance",
+      "home loan",
+      "savings"
+    ],
+    "contact_log": "2026-03-22",
+    "risk_rating": "low",
+    "relationship_manager": "RM Umair",
+    "missed_payments": 2,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0190",
+    "name": "Imran Butt",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "delayed inward remittance",
+      "unauthorized transaction alert",
+      "branch service delay"
+    ],
+    "product_holdings": [
+      "term deposit",
+      "savings"
+    ],
+    "contact_log": "2026-03-18",
+    "risk_rating": "low",
+    "relationship_manager": "RM Aamir",
+    "missed_payments": 2,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0191",
+    "name": "Sadia Raza",
+    "account_type": "retail",
+    "balance_tier": ">5M PKR",
+    "complaint_history": [
+      "loan processing delay",
+      "credit card charge dispute",
+      "branch service delay"
+    ],
+    "product_holdings": [
+      "term deposit",
+      "home loan",
+      "savings",
+      "insurance"
+    ],
+    "contact_log": "2026-03-15",
+    "risk_rating": "low",
+    "relationship_manager": "RM Aamir",
+    "missed_payments": 0,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0192",
+    "name": "Ayesha Khan",
+    "account_type": "corporate",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "unauthorized transaction alert"
+    ],
+    "product_holdings": [
+      "credit card",
+      "auto loan"
+    ],
+    "contact_log": "2026-02-12",
+    "risk_rating": "low",
+    "relationship_manager": "RM Nadia",
+    "missed_payments": 4,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0193",
+    "name": "Hina Malik",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "delayed inward remittance",
+      "mobile app downtime",
+      "branch service delay"
+    ],
+    "product_holdings": [
+      "wealth advisory",
+      "auto loan"
+    ],
+    "contact_log": "2026-04-24",
+    "risk_rating": "medium",
+    "relationship_manager": "RM Bilal",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0194",
+    "name": "Hamza Tariq",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "ATM cash withdrawal issue"
+    ],
+    "product_holdings": [
+      "home loan",
+      "wealth advisory",
+      "savings"
+    ],
+    "contact_log": "2026-01-04",
+    "risk_rating": "low",
+    "relationship_manager": "RM Umair",
+    "missed_payments": 3,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0195",
+    "name": "Mariam Butt",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "loan processing delay",
+      "delayed inward remittance"
+    ],
+    "product_holdings": [
+      "auto loan",
+      "wealth advisory"
+    ],
+    "contact_log": "2026-01-28",
+    "risk_rating": "low",
+    "relationship_manager": "RM Aamir",
+    "missed_payments": 1,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0196",
+    "name": "Sadia Tariq",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "delayed inward remittance",
+      "branch service delay",
+      "credit card charge dispute"
+    ],
+    "product_holdings": [
+      "insurance",
+      "current account",
+      "home loan",
+      "auto loan"
+    ],
+    "contact_log": "2025-12-26",
+    "risk_rating": "high",
+    "relationship_manager": "RM Sana",
+    "missed_payments": 1,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0197",
+    "name": "Fatima Malik",
+    "account_type": "retail",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "savings",
+      "home loan",
+      "current account"
+    ],
+    "contact_log": "2026-02-12",
+    "risk_rating": "low",
+    "relationship_manager": "RM Nadia",
+    "missed_payments": 0,
+    "open_complaints": true,
+    "open_complaints_count": 2
+  },
+  {
+    "customer_id": "CUST0198",
+    "name": "Hamza Ahmed",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [
+      "mobile app downtime"
+    ],
+    "product_holdings": [
+      "home loan"
+    ],
+    "contact_log": "2026-03-20",
+    "risk_rating": "low",
+    "relationship_manager": "RM Hira",
+    "missed_payments": 3,
+    "open_complaints": false,
+    "open_complaints_count": 0
+  },
+  {
+    "customer_id": "CUST0199",
+    "name": "Sarah Shah",
+    "account_type": "retail",
+    "balance_tier": "1M-5M PKR",
+    "complaint_history": [],
+    "product_holdings": [
+      "auto loan"
+    ],
+    "contact_log": "2026-01-09",
+    "risk_rating": "high",
+    "relationship_manager": "RM Sana",
+    "missed_payments": 3,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  },
+  {
+    "customer_id": "CUST0200",
+    "name": "Hassan Butt",
+    "account_type": "corporate",
+    "balance_tier": "<1M PKR",
+    "complaint_history": [
+      "mobile app downtime",
+      "unauthorized transaction alert",
+      "credit card charge dispute"
+    ],
+    "product_holdings": [
+      "savings",
+      "home loan",
+      "credit card"
+    ],
+    "contact_log": "2026-02-27",
+    "risk_rating": "high",
+    "relationship_manager": "RM Aamir",
+    "missed_payments": 3,
+    "open_complaints": true,
+    "open_complaints_count": 1
+  }
+]

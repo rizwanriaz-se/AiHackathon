@@ -1,0 +1,201 @@
+customer_id,name,account_type,balance_tier,complaint_history,product_holdings,contact_log,risk_rating,relationship_manager,missed_payments,open_complaints,open_complaints_count
+CUST0001,John Doe,retail,>5M PKR,"[""credit card charge dispute"", ""branch service delay""]","[""savings"", ""credit card"", ""term deposit""]",2026-04-21,medium,RM Nadia,1,True,1
+CUST0002,Sarah Khan,retail,1M-5M PKR,"[""loan processing delay""]","[""savings"", ""insurance""]",2026-04-18,low,RM Hira,0,False,0
+CUST0003,Ayesha Malik,corporate,>5M PKR,"[""delayed inward remittance""]","[""current account"", ""wealth advisory"", ""term deposit""]",2026-04-23,high,RM Sana,4,True,2
+CUST0004,Omar Hussain,retail,1M-5M PKR,"[""unauthorized transaction alert""]","[""savings""]",2026-01-16,low,RM Aamir,4,False,0
+CUST0005,Sadia Tariq,corporate,>5M PKR,"[""credit card charge dispute"", ""ATM cash withdrawal issue""]","[""home loan"", ""term deposit"", ""credit card""]",2026-02-01,low,RM Umair,1,False,0
+CUST0006,Sarah Khan,retail,1M-5M PKR,"[""unauthorized transaction alert""]","[""savings"", ""current account"", ""wealth advisory""]",2026-03-04,low,RM Bilal,0,False,0
+CUST0007,Fatima Shah,corporate,1M-5M PKR,"[""delayed inward remittance"", ""unauthorized transaction alert"", ""loan processing delay""]","[""auto loan"", ""current account""]",2026-02-15,low,RM Sana,3,False,0
+CUST0008,Ayesha Tariq,retail,1M-5M PKR,"[""branch service delay""]","[""current account"", ""insurance"", ""savings"", ""term deposit""]",2026-04-04,medium,RM Nadia,1,True,3
+CUST0009,Sarah Tariq,retail,<1M PKR,"[""branch service delay"", ""mobile app downtime""]","[""auto loan""]",2026-03-12,low,RM Nadia,2,False,0
+CUST0010,Usman Tariq,retail,<1M PKR,"[""branch service delay""]","[""auto loan""]",2026-02-19,medium,RM Bilal,3,True,1
+CUST0011,Zain Khan,retail,<1M PKR,[],"[""wealth advisory"", ""savings"", ""insurance""]",2026-01-02,high,RM Hira,5,True,2
+CUST0012,Imran Shah,retail,<1M PKR,"[""loan processing delay"", ""mobile app downtime"", ""branch service delay""]","[""credit card"", ""term deposit""]",2026-04-03,low,RM Sana,2,False,0
+CUST0013,Hassan Raza,retail,<1M PKR,"[""unauthorized transaction alert""]","[""insurance"", ""term deposit"", ""wealth advisory""]",2025-12-30,low,RM Aamir,1,True,1
+CUST0014,Fatima Butt,retail,<1M PKR,"[""mobile app downtime""]","[""savings""]",2025-12-30,low,RM Hira,0,True,1
+CUST0015,Fatima Butt,retail,<1M PKR,"[""unauthorized transaction alert""]","[""home loan"", ""insurance"", ""wealth advisory"", ""term deposit""]",2026-04-12,medium,RM Hira,2,False,0
+CUST0016,Sadia Khan,retail,1M-5M PKR,[],"[""insurance""]",2026-01-12,high,RM Bilal,3,True,1
+CUST0017,Omar Shah,retail,1M-5M PKR,"[""credit card charge dispute"", ""mobile app downtime"", ""delayed inward remittance""]","[""savings""]",2026-01-07,low,RM Aamir,0,False,0
+CUST0018,Hina Iqbal,corporate,>5M PKR,"[""loan processing delay""]","[""savings"", ""current account"", ""home loan"", ""wealth advisory""]",2025-12-27,medium,RM Nadia,0,False,0
+CUST0019,Sadia Shah,retail,1M-5M PKR,"[""credit card charge dispute"", ""loan processing delay"", ""ATM cash withdrawal issue""]","[""savings"", ""auto loan""]",2026-04-17,medium,RM Aamir,3,True,1
+CUST0020,Ahmed Sheikh,retail,1M-5M PKR,[],"[""credit card""]",2026-04-16,medium,RM Bilal,4,True,1
+CUST0021,Omar Sheikh,retail,>5M PKR,[],"[""insurance""]",2026-02-11,low,RM Hira,2,True,1
+CUST0022,Imran Sheikh,retail,1M-5M PKR,"[""delayed inward remittance"", ""ATM cash withdrawal issue""]","[""savings""]",2026-02-11,high,RM Aamir,0,False,0
+CUST0023,Ayesha Raza,retail,1M-5M PKR,[],"[""term deposit"", ""credit card""]",2026-01-08,low,RM Hira,0,False,0
+CUST0024,Zain Butt,retail,>5M PKR,"[""unauthorized transaction alert"", ""mobile app downtime""]","[""auto loan"", ""savings""]",2026-01-19,medium,RM Hira,2,False,0
+CUST0025,Hina Iqbal,retail,<1M PKR,"[""branch service delay"", ""delayed inward remittance""]","[""savings"", ""wealth advisory"", ""term deposit""]",2026-04-19,low,RM Bilal,0,True,1
+CUST0026,John Ahmed,retail,<1M PKR,"[""branch service delay"", ""mobile app downtime"", ""unauthorized transaction alert""]","[""credit card""]",2026-01-08,low,RM Sana,3,True,1
+CUST0027,Omar Butt,retail,<1M PKR,[],"[""home loan"", ""term deposit"", ""current account""]",2026-03-10,medium,RM Nadia,0,True,2
+CUST0028,Ayesha Khan,corporate,1M-5M PKR,"[""loan processing delay""]","[""insurance"", ""savings""]",2026-01-14,high,RM Umair,5,False,0
+CUST0029,Fatima Raza,corporate,>5M PKR,[],"[""savings"", ""insurance"", ""home loan"", ""current account""]",2026-03-11,low,RM Bilal,0,True,1
+CUST0030,Hina Tariq,retail,1M-5M PKR,[],"[""term deposit"", ""wealth advisory"", ""auto loan""]",2026-01-07,low,RM Aamir,1,False,0
+CUST0031,Mariam Shah,retail,>5M PKR,"[""mobile app downtime"", ""loan processing delay""]","[""term deposit"", ""wealth advisory"", ""credit card"", ""home loan""]",2026-04-10,low,RM Sana,0,True,3
+CUST0032,Hassan Tariq,retail,<1M PKR,"[""ATM cash withdrawal issue""]","[""current account"", ""term deposit"", ""credit card"", ""auto loan""]",2026-01-06,low,RM Hira,1,True,1
+CUST0033,Mariam Sheikh,retail,1M-5M PKR,"[""credit card charge dispute""]","[""insurance"", ""term deposit"", ""wealth advisory"", ""current account""]",2026-03-17,low,RM Aamir,0,True,1
+CUST0034,Omar Butt,retail,<1M PKR,"[""delayed inward remittance"", ""loan processing delay""]","[""home loan"", ""auto loan"", ""wealth advisory"", ""current account""]",2026-03-19,low,RM Umair,3,True,1
+CUST0035,Fatima Raza,retail,<1M PKR,"[""credit card charge dispute"", ""loan processing delay""]","[""savings"", ""wealth advisory""]",2026-02-05,medium,RM Aamir,5,False,0
+CUST0036,Usman Butt,retail,>5M PKR,"[""delayed inward remittance"", ""loan processing delay"", ""credit card charge dispute""]","[""savings"", ""insurance""]",2026-01-15,low,RM Bilal,2,True,1
+CUST0037,John Sheikh,corporate,1M-5M PKR,[],"[""credit card"", ""insurance"", ""home loan"", ""auto loan""]",2026-03-15,high,RM Nadia,1,True,1
+CUST0038,Sarah Shah,retail,1M-5M PKR,"[""credit card charge dispute"", ""unauthorized transaction alert"", ""delayed inward remittance""]","[""auto loan"", ""insurance"", ""current account"", ""credit card""]",2026-02-21,medium,RM Hira,1,True,2
+CUST0039,Hina Doe,retail,1M-5M PKR,[],"[""credit card"", ""current account""]",2026-01-24,low,RM Nadia,0,False,0
+CUST0040,Sarah Malik,retail,1M-5M PKR,"[""delayed inward remittance"", ""branch service delay"", ""mobile app downtime""]","[""wealth advisory"", ""savings"", ""credit card"", ""term deposit""]",2026-01-05,high,RM Nadia,1,False,0
+CUST0041,Sadia Doe,retail,1M-5M PKR,"[""credit card charge dispute"", ""ATM cash withdrawal issue"", ""delayed inward remittance""]","[""savings"", ""home loan"", ""credit card"", ""insurance""]",2026-01-07,low,RM Bilal,3,True,2
+CUST0042,Ayesha Raza,corporate,1M-5M PKR,[],"[""insurance""]",2026-04-01,low,RM Nadia,4,True,1
+CUST0043,Sadia Shah,retail,1M-5M PKR,"[""loan processing delay"", ""delayed inward remittance""]","[""current account"", ""home loan"", ""savings""]",2026-04-18,high,RM Hira,0,True,2
+CUST0044,Ali Sheikh,retail,<1M PKR,[],"[""home loan"", ""insurance""]",2026-04-05,low,RM Nadia,5,False,0
+CUST0045,Hamza Butt,retail,1M-5M PKR,"[""credit card charge dispute"", ""branch service delay""]","[""credit card""]",2026-02-09,low,RM Hira,0,True,1
+CUST0046,Sarah Iqbal,retail,>5M PKR,"[""mobile app downtime""]","[""current account"", ""term deposit""]",2026-01-06,medium,RM Aamir,1,True,2
+CUST0047,Usman Raza,corporate,1M-5M PKR,"[""mobile app downtime"", ""branch service delay""]","[""savings"", ""insurance"", ""home loan""]",2026-04-11,low,RM Hira,0,True,1
+CUST0048,Hamza Khan,retail,>5M PKR,"[""branch service delay"", ""loan processing delay""]","[""wealth advisory"", ""home loan"", ""term deposit"", ""auto loan""]",2026-01-05,low,RM Aamir,3,False,0
+CUST0049,Hassan Iqbal,retail,1M-5M PKR,"[""ATM cash withdrawal issue"", ""mobile app downtime"", ""delayed inward remittance""]","[""credit card"", ""home loan"", ""current account""]",2026-03-12,low,RM Sana,3,True,1
+CUST0050,John Hussain,retail,<1M PKR,[],"[""insurance"", ""home loan""]",2026-01-26,low,RM Umair,0,True,2
+CUST0051,Hassan Malik,retail,1M-5M PKR,"[""ATM cash withdrawal issue""]","[""wealth advisory"", ""auto loan"", ""insurance""]",2026-01-19,medium,RM Hira,0,False,0
+CUST0052,Fatima Hussain,retail,<1M PKR,"[""ATM cash withdrawal issue""]","[""credit card""]",2026-01-20,low,RM Umair,0,False,0
+CUST0053,Hamza Ahmed,retail,1M-5M PKR,"[""ATM cash withdrawal issue""]","[""term deposit"", ""current account""]",2026-01-24,low,RM Hira,2,True,3
+CUST0054,Hassan Doe,retail,<1M PKR,"[""mobile app downtime"", ""loan processing delay"", ""branch service delay""]","[""wealth advisory"", ""home loan"", ""insurance""]",2026-04-18,low,RM Nadia,0,True,2
+CUST0055,Mariam Iqbal,retail,<1M PKR,[],"[""credit card"", ""insurance""]",2026-04-14,high,RM Aamir,1,True,1
+CUST0056,Mariam Butt,retail,<1M PKR,"[""delayed inward remittance"", ""loan processing delay"", ""ATM cash withdrawal issue""]","[""auto loan"", ""wealth advisory"", ""insurance"", ""savings""]",2026-01-17,low,RM Bilal,2,True,1
+CUST0057,Hamza Ahmed,retail,<1M PKR,"[""mobile app downtime""]","[""wealth advisory"", ""term deposit"", ""auto loan"", ""home loan""]",2026-03-26,low,RM Hira,0,True,1
+CUST0058,Omar Doe,retail,1M-5M PKR,"[""delayed inward remittance""]","[""home loan""]",2025-12-29,low,RM Bilal,2,True,2
+CUST0059,John Shah,retail,<1M PKR,"[""delayed inward remittance"", ""mobile app downtime""]","[""auto loan"", ""term deposit"", ""home loan"", ""credit card""]",2026-02-20,low,RM Sana,0,True,1
+CUST0060,Omar Iqbal,retail,<1M PKR,[],"[""savings"", ""insurance""]",2026-02-10,low,RM Bilal,0,False,0
+CUST0061,Omar Butt,retail,1M-5M PKR,"[""unauthorized transaction alert"", ""delayed inward remittance"", ""mobile app downtime""]","[""term deposit"", ""home loan"", ""credit card"", ""wealth advisory""]",2026-01-05,low,RM Nadia,4,False,0
+CUST0062,Ahmed Malik,retail,<1M PKR,[],"[""current account"", ""credit card"", ""insurance"", ""term deposit""]",2026-01-04,low,RM Aamir,5,True,2
+CUST0063,Ayesha Iqbal,retail,1M-5M PKR,"[""branch service delay"", ""delayed inward remittance""]","[""savings"", ""current account"", ""credit card"", ""auto loan""]",2026-02-27,high,RM Nadia,1,False,0
+CUST0064,Ahmed Hussain,retail,>5M PKR,"[""ATM cash withdrawal issue""]","[""insurance""]",2026-01-07,high,RM Nadia,2,False,0
+CUST0065,Imran Hussain,corporate,1M-5M PKR,"[""branch service delay"", ""unauthorized transaction alert""]","[""insurance"", ""wealth advisory"", ""home loan""]",2026-02-25,medium,RM Nadia,0,True,2
+CUST0066,Hamza Ahmed,retail,1M-5M PKR,[],"[""insurance"", ""credit card"", ""auto loan""]",2026-03-19,medium,RM Sana,3,False,0
+CUST0067,Mariam Malik,retail,1M-5M PKR,"[""ATM cash withdrawal issue"", ""loan processing delay"", ""branch service delay""]","[""wealth advisory"", ""credit card"", ""current account"", ""term deposit""]",2026-03-26,high,RM Nadia,4,False,0
+CUST0068,Hassan Butt,retail,1M-5M PKR,"[""unauthorized transaction alert"", ""loan processing delay"", ""credit card charge dispute""]","[""savings"", ""current account"", ""auto loan"", ""term deposit""]",2026-01-03,medium,RM Aamir,3,True,2
+CUST0069,Omar Butt,retail,1M-5M PKR,"[""mobile app downtime""]","[""auto loan"", ""credit card"", ""wealth advisory"", ""home loan""]",2026-01-05,low,RM Umair,3,False,0
+CUST0070,Omar Tariq,corporate,<1M PKR,"[""loan processing delay"", ""branch service delay"", ""mobile app downtime""]","[""home loan""]",2025-12-28,low,RM Bilal,0,True,1
+CUST0071,Ali Khan,retail,<1M PKR,[],"[""credit card"", ""term deposit"", ""wealth advisory"", ""savings""]",2026-01-13,low,RM Hira,0,True,1
+CUST0072,Usman Malik,retail,<1M PKR,"[""credit card charge dispute""]","[""current account"", ""auto loan""]",2026-02-04,medium,RM Nadia,1,True,1
+CUST0073,Ahmed Raza,corporate,<1M PKR,"[""unauthorized transaction alert"", ""mobile app downtime""]","[""auto loan"", ""term deposit"", ""wealth advisory"", ""current account""]",2026-03-11,high,RM Hira,1,False,0
+CUST0074,Hassan Sheikh,retail,<1M PKR,"[""delayed inward remittance""]","[""current account"", ""wealth advisory"", ""home loan"", ""auto loan""]",2026-03-18,high,RM Hira,0,True,2
+CUST0075,Sarah Khan,retail,>5M PKR,[],"[""auto loan"", ""insurance"", ""current account"", ""wealth advisory""]",2026-03-27,medium,RM Sana,1,False,0
+CUST0076,Hamza Raza,retail,1M-5M PKR,"[""unauthorized transaction alert""]","[""savings""]",2026-04-20,medium,RM Umair,3,True,1
+CUST0077,Hamza Raza,retail,>5M PKR,"[""credit card charge dispute""]","[""auto loan"", ""insurance"", ""current account""]",2026-01-11,low,RM Hira,0,False,0
+CUST0078,Hamza Shah,corporate,1M-5M PKR,"[""loan processing delay""]","[""term deposit"", ""savings"", ""home loan"", ""insurance""]",2026-04-09,low,RM Umair,0,True,1
+CUST0079,Mariam Shah,retail,<1M PKR,"[""mobile app downtime"", ""unauthorized transaction alert""]","[""wealth advisory"", ""savings""]",2026-03-14,high,RM Bilal,1,True,1
+CUST0080,Imran Butt,retail,1M-5M PKR,"[""mobile app downtime"", ""credit card charge dispute"", ""loan processing delay""]","[""auto loan""]",2026-04-12,low,RM Sana,1,True,1
+CUST0081,Hina Iqbal,retail,1M-5M PKR,"[""branch service delay"", ""unauthorized transaction alert"", ""credit card charge dispute""]","[""current account"", ""insurance"", ""home loan"", ""auto loan""]",2026-04-20,medium,RM Bilal,2,True,1
+CUST0082,Fatima Butt,retail,>5M PKR,"[""branch service delay"", ""unauthorized transaction alert""]","[""savings"", ""home loan"", ""credit card""]",2026-01-06,medium,RM Aamir,4,False,0
+CUST0083,Sarah Shah,retail,1M-5M PKR,"[""credit card charge dispute"", ""loan processing delay""]","[""current account"", ""insurance""]",2026-03-29,medium,RM Bilal,2,False,0
+CUST0084,Usman Ahmed,retail,<1M PKR,"[""credit card charge dispute""]","[""credit card"", ""savings"", ""term deposit""]",2026-04-08,low,RM Bilal,4,False,0
+CUST0085,Mariam Butt,retail,<1M PKR,"[""branch service delay"", ""mobile app downtime"", ""unauthorized transaction alert""]","[""wealth advisory"", ""insurance"", ""credit card"", ""auto loan""]",2026-02-26,low,RM Sana,0,False,0
+CUST0086,Imran Raza,retail,1M-5M PKR,"[""unauthorized transaction alert"", ""mobile app downtime"", ""loan processing delay""]","[""insurance"", ""home loan"", ""term deposit"", ""savings""]",2026-04-15,high,RM Hira,4,True,1
+CUST0087,Hina Butt,retail,<1M PKR,"[""delayed inward remittance"", ""branch service delay""]","[""wealth advisory"", ""auto loan"", ""insurance""]",2026-01-13,medium,RM Umair,0,True,1
+CUST0088,Hassan Malik,retail,1M-5M PKR,"[""credit card charge dispute"", ""delayed inward remittance"", ""ATM cash withdrawal issue""]","[""insurance"", ""home loan"", ""term deposit"", ""savings""]",2026-03-15,medium,RM Hira,3,False,0
+CUST0089,Ahmed Khan,corporate,1M-5M PKR,[],"[""insurance""]",2026-01-11,low,RM Aamir,1,False,0
+CUST0090,Hassan Butt,retail,1M-5M PKR,"[""loan processing delay"", ""unauthorized transaction alert""]","[""savings"", ""credit card"", ""auto loan"", ""insurance""]",2026-02-10,low,RM Bilal,0,False,0
+CUST0091,John Sheikh,retail,<1M PKR,"[""mobile app downtime"", ""ATM cash withdrawal issue""]","[""insurance"", ""wealth advisory""]",2026-02-05,medium,RM Sana,0,True,2
+CUST0092,Ayesha Doe,retail,>5M PKR,"[""ATM cash withdrawal issue""]","[""term deposit"", ""credit card"", ""savings""]",2026-02-11,medium,RM Aamir,4,False,0
+CUST0093,Hamza Khan,retail,1M-5M PKR,"[""delayed inward remittance""]","[""wealth advisory"", ""credit card"", ""current account"", ""insurance""]",2026-01-15,high,RM Sana,0,True,1
+CUST0094,Imran Sheikh,retail,<1M PKR,[],"[""wealth advisory"", ""term deposit"", ""home loan""]",2026-02-27,low,RM Bilal,0,True,1
+CUST0095,Hina Sheikh,corporate,<1M PKR,"[""branch service delay"", ""unauthorized transaction alert"", ""ATM cash withdrawal issue""]","[""home loan""]",2026-04-17,low,RM Hira,1,False,0
+CUST0096,Sadia Malik,corporate,1M-5M PKR,[],"[""wealth advisory""]",2026-04-02,low,RM Sana,3,False,0
+CUST0097,Zain Butt,retail,1M-5M PKR,[],"[""savings"", ""home loan"", ""wealth advisory"", ""insurance""]",2026-01-04,low,RM Nadia,4,True,2
+CUST0098,Imran Khan,retail,1M-5M PKR,[],"[""credit card"", ""insurance"", ""auto loan""]",2026-04-13,low,RM Aamir,1,False,0
+CUST0099,Ayesha Butt,retail,1M-5M PKR,"[""unauthorized transaction alert"", ""ATM cash withdrawal issue""]","[""term deposit"", ""insurance""]",2026-02-18,medium,RM Sana,1,False,0
+CUST0100,Hamza Hussain,retail,>5M PKR,"[""credit card charge dispute""]","[""credit card""]",2026-04-02,medium,RM Umair,0,True,1
+CUST0101,Ahmed Raza,retail,>5M PKR,"[""unauthorized transaction alert"", ""branch service delay"", ""loan processing delay""]","[""term deposit"", ""current account"", ""home loan""]",2026-02-27,medium,RM Hira,2,False,0
+CUST0102,Usman Iqbal,retail,<1M PKR,[],"[""term deposit""]",2026-04-15,medium,RM Aamir,0,False,0
+CUST0103,John Doe,retail,1M-5M PKR,[],"[""home loan"", ""credit card"", ""auto loan"", ""wealth advisory""]",2026-04-17,low,RM Hira,1,True,1
+CUST0104,Zain Iqbal,corporate,<1M PKR,"[""delayed inward remittance"", ""branch service delay"", ""unauthorized transaction alert""]","[""term deposit"", ""credit card""]",2026-03-06,low,RM Hira,2,False,0
+CUST0105,Usman Doe,retail,<1M PKR,"[""mobile app downtime"", ""branch service delay""]","[""auto loan"", ""credit card"", ""term deposit"", ""wealth advisory""]",2026-03-13,low,RM Umair,2,False,0
+CUST0106,Usman Doe,retail,<1M PKR,"[""credit card charge dispute"", ""branch service delay"", ""mobile app downtime""]","[""insurance"", ""term deposit"", ""credit card""]",2026-01-29,medium,RM Umair,5,True,1
+CUST0107,Sarah Raza,corporate,>5M PKR,"[""mobile app downtime"", ""ATM cash withdrawal issue""]","[""credit card"", ""current account"", ""wealth advisory""]",2026-03-31,low,RM Bilal,0,True,1
+CUST0108,Ayesha Doe,retail,<1M PKR,[],"[""credit card"", ""auto loan"", ""home loan""]",2026-04-01,medium,RM Sana,3,True,1
+CUST0109,Fatima Iqbal,corporate,<1M PKR,"[""delayed inward remittance""]","[""wealth advisory"", ""current account"", ""auto loan""]",2026-01-11,medium,RM Bilal,1,False,0
+CUST0110,Ayesha Iqbal,retail,>5M PKR,"[""loan processing delay"", ""delayed inward remittance""]","[""credit card"", ""insurance"", ""current account"", ""auto loan""]",2026-04-18,medium,RM Hira,5,False,0
+CUST0111,Usman Malik,retail,<1M PKR,"[""mobile app downtime"", ""credit card charge dispute""]","[""wealth advisory"", ""auto loan"", ""current account""]",2026-04-13,high,RM Bilal,4,True,2
+CUST0112,Hassan Butt,corporate,>5M PKR,"[""branch service delay"", ""ATM cash withdrawal issue"", ""credit card charge dispute""]","[""current account"", ""credit card"", ""wealth advisory"", ""savings""]",2026-01-07,medium,RM Hira,5,False,0
+CUST0113,Ali Iqbal,corporate,<1M PKR,"[""loan processing delay""]","[""wealth advisory"", ""auto loan"", ""savings"", ""term deposit""]",2026-03-28,medium,RM Sana,0,True,2
+CUST0114,Fatima Malik,corporate,1M-5M PKR,"[""ATM cash withdrawal issue""]","[""savings""]",2026-02-02,medium,RM Nadia,1,True,1
+CUST0115,Ali Sheikh,retail,>5M PKR,"[""unauthorized transaction alert""]","[""auto loan"", ""home loan""]",2026-03-10,low,RM Nadia,1,True,1
+CUST0116,Hassan Iqbal,retail,1M-5M PKR,[],"[""wealth advisory"", ""savings"", ""term deposit"", ""home loan""]",2026-01-19,low,RM Aamir,1,False,0
+CUST0117,Ayesha Tariq,retail,1M-5M PKR,"[""credit card charge dispute"", ""mobile app downtime""]","[""term deposit"", ""insurance"", ""wealth advisory""]",2026-02-24,high,RM Nadia,2,True,1
+CUST0118,Zain Ahmed,retail,>5M PKR,"[""mobile app downtime"", ""ATM cash withdrawal issue"", ""credit card charge dispute""]","[""home loan""]",2026-03-15,high,RM Sana,0,True,1
+CUST0119,Hassan Iqbal,retail,>5M PKR,"[""ATM cash withdrawal issue""]","[""savings"", ""insurance"", ""term deposit""]",2026-04-09,medium,RM Nadia,1,False,0
+CUST0120,Sarah Butt,corporate,1M-5M PKR,"[""delayed inward remittance""]","[""term deposit"", ""insurance"", ""auto loan"", ""credit card""]",2026-01-21,low,RM Nadia,4,False,0
+CUST0121,Mariam Malik,retail,>5M PKR,[],"[""auto loan"", ""credit card"", ""home loan""]",2026-04-03,medium,RM Hira,1,False,0
+CUST0122,Hassan Shah,retail,1M-5M PKR,"[""ATM cash withdrawal issue"", ""unauthorized transaction alert"", ""mobile app downtime""]","[""insurance""]",2026-01-12,medium,RM Bilal,4,True,1
+CUST0123,Sarah Tariq,corporate,<1M PKR,[],"[""current account"", ""wealth advisory""]",2026-03-09,low,RM Sana,2,True,1
+CUST0124,Hassan Tariq,retail,<1M PKR,"[""loan processing delay"", ""mobile app downtime"", ""branch service delay""]","[""term deposit"", ""home loan""]",2026-03-20,low,RM Aamir,1,False,0
+CUST0125,Fatima Sheikh,retail,<1M PKR,[],"[""auto loan"", ""term deposit"", ""home loan""]",2026-03-19,medium,RM Nadia,1,True,2
+CUST0126,Hamza Iqbal,retail,<1M PKR,"[""mobile app downtime"", ""unauthorized transaction alert"", ""ATM cash withdrawal issue""]","[""current account"", ""auto loan"", ""insurance""]",2026-01-06,low,RM Umair,0,False,0
+CUST0127,Sarah Raza,corporate,1M-5M PKR,[],"[""credit card"", ""current account""]",2026-04-21,low,RM Sana,3,True,1
+CUST0128,Hina Raza,retail,>5M PKR,[],"[""auto loan""]",2026-02-16,low,RM Nadia,2,True,1
+CUST0129,Omar Sheikh,corporate,<1M PKR,"[""delayed inward remittance"", ""unauthorized transaction alert"", ""branch service delay""]","[""credit card"", ""insurance"", ""auto loan""]",2026-04-01,medium,RM Bilal,5,True,1
+CUST0130,Zain Hussain,retail,>5M PKR,"[""ATM cash withdrawal issue""]","[""credit card"", ""wealth advisory""]",2026-03-11,high,RM Sana,0,False,0
+CUST0131,Ayesha Sheikh,corporate,>5M PKR,"[""credit card charge dispute"", ""unauthorized transaction alert""]","[""current account"", ""auto loan"", ""term deposit""]",2026-02-09,low,RM Umair,0,True,1
+CUST0132,Ali Tariq,retail,>5M PKR,[],"[""current account""]",2026-01-16,medium,RM Umair,0,True,2
+CUST0133,Hamza Raza,retail,1M-5M PKR,"[""unauthorized transaction alert"", ""ATM cash withdrawal issue""]","[""home loan"", ""insurance"", ""term deposit"", ""wealth advisory""]",2026-04-15,medium,RM Bilal,2,False,0
+CUST0134,Sarah Khan,retail,1M-5M PKR,"[""loan processing delay"", ""unauthorized transaction alert""]","[""term deposit"", ""home loan"", ""current account""]",2026-02-18,medium,RM Hira,0,True,1
+CUST0135,Hina Hussain,retail,<1M PKR,[],"[""insurance"", ""wealth advisory"", ""auto loan""]",2026-01-04,high,RM Hira,1,False,0
+CUST0136,Hina Shah,corporate,1M-5M PKR,"[""delayed inward remittance"", ""ATM cash withdrawal issue"", ""loan processing delay""]","[""current account""]",2026-02-25,high,RM Bilal,0,False,0
+CUST0137,Ayesha Iqbal,retail,<1M PKR,"[""ATM cash withdrawal issue"", ""branch service delay"", ""mobile app downtime""]","[""insurance""]",2026-01-21,low,RM Nadia,0,True,1
+CUST0138,Ahmed Doe,retail,<1M PKR,"[""mobile app downtime"", ""delayed inward remittance""]","[""auto loan"", ""insurance"", ""wealth advisory"", ""term deposit""]",2026-04-12,low,RM Hira,2,False,0
+CUST0139,Sadia Khan,retail,<1M PKR,"[""branch service delay"", ""mobile app downtime"", ""unauthorized transaction alert""]","[""credit card""]",2026-01-12,low,RM Nadia,0,True,1
+CUST0140,John Raza,retail,>5M PKR,"[""credit card charge dispute"", ""delayed inward remittance""]","[""term deposit"", ""auto loan"", ""insurance""]",2026-01-24,medium,RM Nadia,0,True,2
+CUST0141,Hamza Tariq,corporate,<1M PKR,"[""loan processing delay"", ""unauthorized transaction alert""]","[""wealth advisory""]",2026-01-14,high,RM Sana,2,True,3
+CUST0142,Fatima Ahmed,retail,1M-5M PKR,"[""credit card charge dispute"", ""unauthorized transaction alert"", ""loan processing delay""]","[""current account""]",2026-02-27,low,RM Bilal,2,False,0
+CUST0143,Hassan Tariq,retail,<1M PKR,"[""loan processing delay"", ""unauthorized transaction alert"", ""mobile app downtime""]","[""home loan"", ""auto loan""]",2026-02-22,low,RM Hira,1,True,1
+CUST0144,John Iqbal,corporate,1M-5M PKR,"[""branch service delay"", ""delayed inward remittance""]","[""home loan"", ""credit card""]",2026-03-27,high,RM Hira,1,True,1
+CUST0145,John Malik,corporate,1M-5M PKR,"[""ATM cash withdrawal issue"", ""branch service delay"", ""loan processing delay""]","[""current account"", ""auto loan"", ""term deposit""]",2025-12-31,high,RM Hira,2,False,0
+CUST0146,Sadia Raza,corporate,>5M PKR,[],"[""wealth advisory"", ""term deposit"", ""credit card""]",2026-03-28,low,RM Sana,0,False,0
+CUST0147,Omar Hussain,retail,1M-5M PKR,"[""credit card charge dispute""]","[""home loan""]",2026-04-18,low,RM Hira,0,False,0
+CUST0148,Hassan Iqbal,retail,<1M PKR,"[""delayed inward remittance""]","[""wealth advisory"", ""term deposit"", ""current account"", ""credit card""]",2026-02-01,low,RM Aamir,3,False,0
+CUST0149,Ayesha Ahmed,retail,<1M PKR,[],"[""insurance"", ""wealth advisory""]",2026-01-07,low,RM Nadia,3,True,2
+CUST0150,Mariam Sheikh,retail,1M-5M PKR,[],"[""auto loan""]",2026-04-11,high,RM Hira,4,False,0
+CUST0151,Ayesha Raza,retail,>5M PKR,"[""loan processing delay""]","[""auto loan"", ""current account"", ""savings"", ""credit card""]",2026-02-01,low,RM Bilal,1,False,0
+CUST0152,Hina Tariq,retail,<1M PKR,"[""credit card charge dispute""]","[""insurance"", ""auto loan"", ""credit card"", ""savings""]",2026-04-12,low,RM Bilal,0,True,1
+CUST0153,Hassan Hussain,retail,>5M PKR,"[""loan processing delay"", ""ATM cash withdrawal issue"", ""unauthorized transaction alert""]","[""savings"", ""credit card"", ""term deposit""]",2026-04-17,medium,RM Nadia,0,False,0
+CUST0154,Fatima Doe,retail,<1M PKR,"[""unauthorized transaction alert"", ""mobile app downtime""]","[""term deposit"", ""auto loan"", ""current account""]",2026-02-22,low,RM Umair,1,True,2
+CUST0155,Imran Shah,corporate,<1M PKR,"[""loan processing delay""]","[""current account"", ""auto loan""]",2026-01-24,low,RM Sana,3,True,2
+CUST0156,Fatima Sheikh,retail,>5M PKR,"[""credit card charge dispute""]","[""wealth advisory"", ""savings"", ""term deposit""]",2026-02-21,low,RM Sana,4,False,0
+CUST0157,Hamza Ahmed,retail,<1M PKR,[],"[""auto loan"", ""term deposit"", ""savings"", ""home loan""]",2026-01-19,low,RM Aamir,0,False,0
+CUST0158,Sarah Doe,retail,<1M PKR,[],"[""savings"", ""credit card"", ""home loan"", ""current account""]",2026-01-16,medium,RM Umair,0,True,3
+CUST0159,Ayesha Shah,retail,<1M PKR,"[""delayed inward remittance"", ""mobile app downtime"", ""branch service delay""]","[""term deposit"", ""savings""]",2026-03-05,low,RM Umair,5,False,0
+CUST0160,Imran Khan,corporate,>5M PKR,"[""unauthorized transaction alert"", ""loan processing delay"", ""branch service delay""]","[""insurance"", ""wealth advisory"", ""current account"", ""term deposit""]",2026-04-05,low,RM Umair,3,True,3
+CUST0161,Ahmed Sheikh,corporate,<1M PKR,[],"[""home loan"", ""savings""]",2026-04-20,low,RM Umair,2,True,1
+CUST0162,John Iqbal,retail,<1M PKR,"[""branch service delay""]","[""savings"", ""current account""]",2026-03-26,medium,RM Umair,3,False,0
+CUST0163,Hamza Iqbal,retail,1M-5M PKR,"[""ATM cash withdrawal issue""]","[""home loan"", ""wealth advisory""]",2026-04-17,medium,RM Sana,3,True,2
+CUST0164,Hamza Malik,corporate,>5M PKR,"[""mobile app downtime"", ""ATM cash withdrawal issue"", ""delayed inward remittance""]","[""insurance"", ""home loan"", ""current account""]",2026-04-01,medium,RM Nadia,2,False,0
+CUST0165,Fatima Khan,retail,<1M PKR,"[""mobile app downtime"", ""branch service delay"", ""delayed inward remittance""]","[""credit card"", ""home loan"", ""current account"", ""wealth advisory""]",2026-02-01,low,RM Nadia,4,False,0
+CUST0166,Fatima Sheikh,corporate,<1M PKR,"[""delayed inward remittance"", ""unauthorized transaction alert""]","[""current account""]",2026-01-22,medium,RM Bilal,3,False,0
+CUST0167,Ahmed Raza,retail,>5M PKR,[],"[""home loan"", ""term deposit""]",2025-12-28,low,RM Sana,0,True,3
+CUST0168,John Raza,retail,<1M PKR,"[""delayed inward remittance"", ""loan processing delay""]","[""auto loan"", ""credit card"", ""insurance""]",2026-02-24,low,RM Umair,0,False,0
+CUST0169,John Sheikh,retail,>5M PKR,"[""mobile app downtime"", ""branch service delay"", ""credit card charge dispute""]","[""savings"", ""credit card""]",2026-02-09,medium,RM Hira,4,False,0
+CUST0170,Sadia Raza,retail,<1M PKR,"[""branch service delay"", ""unauthorized transaction alert"", ""ATM cash withdrawal issue""]","[""wealth advisory"", ""term deposit"", ""insurance""]",2026-02-25,low,RM Hira,1,True,2
+CUST0171,Usman Tariq,retail,1M-5M PKR,[],"[""current account""]",2026-04-18,medium,RM Nadia,1,True,2
+CUST0172,Zain Raza,retail,1M-5M PKR,"[""branch service delay""]","[""term deposit"", ""savings"", ""auto loan"", ""wealth advisory""]",2026-01-30,low,RM Aamir,0,False,0
+CUST0173,Ayesha Hussain,retail,<1M PKR,"[""mobile app downtime"", ""branch service delay""]","[""credit card"", ""savings"", ""insurance"", ""auto loan""]",2026-03-31,medium,RM Hira,0,True,1
+CUST0174,Usman Butt,corporate,<1M PKR,"[""delayed inward remittance"", ""branch service delay"", ""credit card charge dispute""]","[""auto loan"", ""term deposit""]",2026-01-31,high,RM Umair,1,False,0
+CUST0175,Ahmed Raza,corporate,<1M PKR,[],"[""credit card""]",2026-01-06,low,RM Hira,1,True,1
+CUST0176,Sadia Sheikh,retail,>5M PKR,[],"[""home loan"", ""insurance""]",2026-02-23,low,RM Aamir,0,True,1
+CUST0177,Ayesha Malik,retail,<1M PKR,"[""loan processing delay""]","[""savings"", ""current account"", ""auto loan""]",2025-12-27,low,RM Bilal,1,True,1
+CUST0178,Sadia Khan,retail,1M-5M PKR,"[""delayed inward remittance"", ""unauthorized transaction alert""]","[""current account"", ""auto loan""]",2026-04-18,low,RM Bilal,4,True,1
+CUST0179,Hassan Shah,corporate,<1M PKR,"[""loan processing delay"", ""ATM cash withdrawal issue"", ""mobile app downtime""]","[""wealth advisory"", ""home loan"", ""current account""]",2026-03-07,low,RM Umair,3,True,3
+CUST0180,Hamza Doe,retail,<1M PKR,"[""unauthorized transaction alert""]","[""current account""]",2026-03-07,medium,RM Umair,3,False,0
+CUST0181,Ayesha Malik,retail,<1M PKR,"[""delayed inward remittance"", ""ATM cash withdrawal issue""]","[""current account"", ""wealth advisory"", ""savings""]",2026-02-26,medium,RM Sana,1,False,0
+CUST0182,Hina Malik,retail,<1M PKR,"[""loan processing delay"", ""delayed inward remittance""]","[""auto loan""]",2026-01-15,low,RM Sana,1,False,0
+CUST0183,Ahmed Doe,corporate,>5M PKR,"[""credit card charge dispute"", ""loan processing delay"", ""ATM cash withdrawal issue""]","[""auto loan"", ""home loan"", ""current account""]",2026-02-28,low,RM Hira,2,False,0
+CUST0184,Hina Khan,retail,<1M PKR,"[""branch service delay"", ""loan processing delay"", ""credit card charge dispute""]","[""current account"", ""wealth advisory"", ""credit card"", ""savings""]",2026-01-07,medium,RM Hira,0,False,0
+CUST0185,Ayesha Malik,retail,<1M PKR,"[""ATM cash withdrawal issue""]","[""home loan"", ""wealth advisory"", ""credit card""]",2026-03-15,low,RM Umair,4,True,1
+CUST0186,Mariam Shah,retail,>5M PKR,"[""loan processing delay"", ""delayed inward remittance""]","[""current account"", ""auto loan"", ""wealth advisory""]",2026-04-01,medium,RM Sana,3,False,0
+CUST0187,Omar Raza,retail,1M-5M PKR,"[""loan processing delay"", ""unauthorized transaction alert""]","[""insurance""]",2026-04-07,medium,RM Bilal,5,False,0
+CUST0188,Sadia Shah,retail,<1M PKR,"[""branch service delay"", ""delayed inward remittance"", ""loan processing delay""]","[""insurance"", ""auto loan"", ""savings"", ""credit card""]",2026-02-07,medium,RM Aamir,1,False,0
+CUST0189,Ali Butt,retail,<1M PKR,[],"[""term deposit"", ""insurance"", ""home loan"", ""savings""]",2026-03-22,low,RM Umair,2,False,0
+CUST0190,Imran Butt,retail,1M-5M PKR,"[""delayed inward remittance"", ""unauthorized transaction alert"", ""branch service delay""]","[""term deposit"", ""savings""]",2026-03-18,low,RM Aamir,2,False,0
+CUST0191,Sadia Raza,retail,>5M PKR,"[""loan processing delay"", ""credit card charge dispute"", ""branch service delay""]","[""term deposit"", ""home loan"", ""savings"", ""insurance""]",2026-03-15,low,RM Aamir,0,False,0
+CUST0192,Ayesha Khan,corporate,<1M PKR,"[""unauthorized transaction alert""]","[""credit card"", ""auto loan""]",2026-02-12,low,RM Nadia,4,True,1
+CUST0193,Hina Malik,retail,<1M PKR,"[""delayed inward remittance"", ""mobile app downtime"", ""branch service delay""]","[""wealth advisory"", ""auto loan""]",2026-04-24,medium,RM Bilal,0,True,1
+CUST0194,Hamza Tariq,retail,1M-5M PKR,"[""ATM cash withdrawal issue""]","[""home loan"", ""wealth advisory"", ""savings""]",2026-01-04,low,RM Umair,3,True,1
+CUST0195,Mariam Butt,retail,<1M PKR,"[""loan processing delay"", ""delayed inward remittance""]","[""auto loan"", ""wealth advisory""]",2026-01-28,low,RM Aamir,1,False,0
+CUST0196,Sadia Tariq,retail,<1M PKR,"[""delayed inward remittance"", ""branch service delay"", ""credit card charge dispute""]","[""insurance"", ""current account"", ""home loan"", ""auto loan""]",2025-12-26,high,RM Sana,1,False,0
+CUST0197,Fatima Malik,retail,<1M PKR,[],"[""savings"", ""home loan"", ""current account""]",2026-02-12,low,RM Nadia,0,True,2
+CUST0198,Hamza Ahmed,retail,1M-5M PKR,"[""mobile app downtime""]","[""home loan""]",2026-03-20,low,RM Hira,3,False,0
+CUST0199,Sarah Shah,retail,1M-5M PKR,[],"[""auto loan""]",2026-01-09,high,RM Sana,3,True,1
+CUST0200,Hassan Butt,corporate,<1M PKR,"[""mobile app downtime"", ""unauthorized transaction alert"", ""credit card charge dispute""]","[""savings"", ""home loan"", ""credit card""]",2026-02-27,high,RM Aamir,3,True,1
