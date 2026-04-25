@@ -1,0 +1,8 @@
+timestamp,customer_id,query,response_time_seconds,human_baseline_seconds,time_saved_seconds,upvote,downvote,satisfaction_after
+2026-04-25T12:44:27.289Z_1777121067289971500,CUST0001,Who is John Doe?,4.206,300.000,295.794,False,True,0.00
+2026-04-25T12:44:48.321Z_1777121088321459000,CUST0001,Who is John Doe?,3.962,300.000,296.038,True,False,50.00
+2026-04-25T12:45:55.820Z_1777121155820544000,CUST0001,List all high-value customers (balance >5M PKR) with open complaints,4.327,300.000,295.673,None,None,50.00
+2026-04-25T12:46:43.804Z_1777121203804685100,CUST0001,How many Relationship MAnagers are there?,4.075,300.000,295.925,None,None,50.00
+2026-04-25T12:47:03.170Z_1777121223170084500,CUST0001,John Doe Relationship manager?,3.831,300.000,296.169,None,None,50.00
+2026-04-25T12:47:13.822Z_1777121233822743100,CUST0001,who is Hira?,4.056,300.000,295.944,None,None,50.00
+2026-04-25T12:47:23.915Z_1777121243915359300,CUST0001,Show me customers with 3+ missed payments,4.400,300.000,295.600,None,None,50.00

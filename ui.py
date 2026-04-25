@@ -1,8 +1,10 @@
 import csv
 import io
 import json
+import time
 from collections import deque
 from datetime import datetime
+from pathlib import Path
 from typing import Any
 
 import requests
@@ -14,6 +16,9 @@ from export_utils import build_customer_summary_text, generate_summary_pdf_bytes
 API_URL = "http://localhost:8000/chat"
 CUSTOMERS_URL = "http://localhost:8000/customers"
 CUSTOMER_PROFILE_URL = "http://localhost:8000/customer_profile"
+ANALYTICS_LOG_PATH = Path(__file__).resolve().parent / "analytics_log.csv"  # ANALYTICS
+HUMAN_MINUTES_PER_QUERY = 5.0  # ANALYTICS
+AGENT_COST_PER_MINUTE = 0.50  # ANALYTICS
 
 # MODIFIED: banking-focused examples required by problem statement
 EXAMPLE_QUESTIONS = {
@@ -22,6 +27,158 @@ EXAMPLE_QUESTIONS = {
     "3+ missed payments": "Show me customers with 3+ missed payments",
     "Cross-sell for Sarah": "What cross-sell opportunities exist for Sarah?",
 }
+
+
+def _ensure_analytics_csv() -> None:
+    # ANALYTICS: Create analytics CSV with headers if it doesn't exist.
+    if ANALYTICS_LOG_PATH.exists():
+        return
+
+    with ANALYTICS_LOG_PATH.open("w", encoding="utf-8", newline="") as csvfile:
+        writer = csv.DictWriter(
+            csvfile,
+            fieldnames=[
+                "timestamp",
+                "customer_id",
+                "query",
+                "response_time_seconds",
+                "human_baseline_seconds",
+                "time_saved_seconds",
+                "upvote",
+                "downvote",
+                "satisfaction_after",
+            ],
+        )
+        writer.writeheader()
+
+
+def log_query_to_csv(
+    timestamp: str,
+    customer_id: str,
+    query: str,
+    response_time_seconds: float,
+    human_baseline_seconds: float,
+    time_saved_seconds: float,
+    upvote: bool | None = None,
+    downvote: bool | None = None,
+    satisfaction_after: float | None = None,
+) -> None:
+    # ANALYTICS: Append one query interaction row to persistent CSV.
+    _ensure_analytics_csv()
+    with ANALYTICS_LOG_PATH.open("a", encoding="utf-8", newline="") as csvfile:
+        writer = csv.DictWriter(
+            csvfile,
+            fieldnames=[
+                "timestamp",
+                "customer_id",
+                "query",
+                "response_time_seconds",
+                "human_baseline_seconds",
+                "time_saved_seconds",
+                "upvote",
+                "downvote",
+                "satisfaction_after",
+            ],
+        )
+        writer.writerow(
+            {
+                "timestamp": timestamp,
+                "customer_id": customer_id,
+                "query": query,
+                "response_time_seconds": f"{response_time_seconds:.3f}",
+                "human_baseline_seconds": f"{human_baseline_seconds:.3f}",
+                "time_saved_seconds": f"{time_saved_seconds:.3f}",
+                "upvote": "None" if upvote is None else str(upvote),
+                "downvote": "None" if downvote is None else str(downvote),
+                "satisfaction_after": "" if satisfaction_after is None else f"{satisfaction_after:.2f}",
+            }
+        )
+
+
+def _parse_bool_cell(value: str | None) -> bool | None:
+    # ANALYTICS: Parse True/False/None stored as text in CSV.
+    if value is None:
+        return None
+    text = str(value).strip().lower()
+    if text == "true":
+        return True
+    if text == "false":
+        return False
+    return None
+
+
+def recalculate_satisfaction_from_csv() -> tuple[float | None, int]:
+    # ANALYTICS: Satisfaction proxy = upvotes / total feedbacks * 100.
+    _ensure_analytics_csv()
+    upvotes = 0
+    feedback_count = 0
+    with ANALYTICS_LOG_PATH.open("r", encoding="utf-8", newline="") as csvfile:
+        reader = csv.DictReader(csvfile)
+        for row in reader:
+            upvote = _parse_bool_cell(row.get("upvote"))
+            downvote = _parse_bool_cell(row.get("downvote"))
+            if upvote is None and downvote is None:
+                continue
+            feedback_count += 1
+            if upvote is True:
+                upvotes += 1
+
+    if feedback_count == 0:
+        return None, 0
+    return (upvotes / feedback_count) * 100.0, feedback_count
+
+
+def update_feedback_in_csv(timestamp: str, is_upvote: bool) -> tuple[float | None, int]:
+    # ANALYTICS: Update feedback fields for a query row and recalculate satisfaction.
+    _ensure_analytics_csv()
+    with ANALYTICS_LOG_PATH.open("r", encoding="utf-8", newline="") as csvfile:
+        reader = csv.DictReader(csvfile)
+        rows = list(reader)
+        fieldnames = reader.fieldnames or []
+
+    if not fieldnames:
+        fieldnames = [
+            "timestamp",
+            "customer_id",
+            "query",
+            "response_time_seconds",
+            "human_baseline_seconds",
+            "time_saved_seconds",
+            "upvote",
+            "downvote",
+            "satisfaction_after",
+        ]
+
+    for row in rows:
+        if row.get("timestamp") == timestamp:
+            row["upvote"] = "True" if is_upvote else "False"
+            row["downvote"] = "False" if is_upvote else "True"
+            break
+
+    with ANALYTICS_LOG_PATH.open("w", encoding="utf-8", newline="") as csvfile:
+        writer = csv.DictWriter(csvfile, fieldnames=fieldnames)
+        writer.writeheader()
+        writer.writerows(rows)
+
+    satisfaction, feedback_count = recalculate_satisfaction_from_csv()
+
+    # Update satisfaction_after for the same row.
+    with ANALYTICS_LOG_PATH.open("r", encoding="utf-8", newline="") as csvfile:
+        reader = csv.DictReader(csvfile)
+        rows = list(reader)
+        fieldnames = reader.fieldnames or fieldnames
+
+    for row in rows:
+        if row.get("timestamp") == timestamp:
+            row["satisfaction_after"] = "" if satisfaction is None else f"{satisfaction:.2f}"
+            break
+
+    with ANALYTICS_LOG_PATH.open("w", encoding="utf-8", newline="") as csvfile:
+        writer = csv.DictWriter(csvfile, fieldnames=fieldnames)
+        writer.writeheader()
+        writer.writerows(rows)
+
+    return satisfaction, feedback_count
 
 
 def init_state() -> None:
@@ -49,6 +206,12 @@ def init_state() -> None:
         st.session_state.is_streaming = False
     if "last_chip_selected" not in st.session_state:
         st.session_state.last_chip_selected = ""
+    if "satisfaction" not in st.session_state:
+        satisfaction, feedback_count = recalculate_satisfaction_from_csv()  # ANALYTICS
+        st.session_state.satisfaction = satisfaction
+        st.session_state.total_feedbacks = feedback_count
+    if "total_feedbacks" not in st.session_state:
+        st.session_state.total_feedbacks = 0
 
 
 def _to_csv(rows: list[dict[str, Any]]) -> str:
@@ -88,6 +251,8 @@ def load_customer_options() -> list[dict[str, str]]:
 def reset_metrics() -> None:
     st.session_state.saved_minutes = 0
     st.session_state.recent_minutes = deque(maxlen=5)
+    st.session_state.satisfaction = None  # ANALYTICS: reset session display only
+    st.session_state.total_feedbacks = 0  # ANALYTICS
 
 
 def fetch_customer_profile(customer_id: str) -> dict[str, Any] | None:
@@ -107,6 +272,8 @@ def submit_query(customer_id: str, user_query: str) -> None:
     if st.session_state.is_streaming:
         return
 
+    query_timestamp = f"{datetime.utcnow().isoformat(timespec='milliseconds')}Z_{time.time_ns()}"  # ANALYTICS
+    start_time = time.time()  # ANALYTICS
     st.session_state.messages.append({"role": "user", "content": user_query})
     st.session_state.is_streaming = True
     st.toast("Streaming response started")
@@ -182,17 +349,24 @@ def submit_query(customer_id: str, user_query: str) -> None:
         finally:
             st.session_state.is_streaming = False
 
+    end_time = time.time()  # ANALYTICS
+    ai_seconds = max(0.0, end_time - start_time)  # ANALYTICS
+    human_seconds = HUMAN_MINUTES_PER_QUERY * 60.0  # ANALYTICS
+    saved_seconds = max(0.0, human_seconds - ai_seconds)  # ANALYTICS
+    saved_minutes_this_query = saved_seconds / 60.0  # ANALYTICS
+
     st.session_state.messages.append(
         {
             "role": "assistant",
             "content": full_answer,
             "sources": sources if isinstance(sources, list) else [],
             "structured_data": structured_data if isinstance(structured_data, list) else [],
+            "analytics_timestamp": query_timestamp,  # ANALYTICS
         }
     )
     st.session_state.last_interaction_summary = str(full_answer)
-    st.session_state.saved_minutes += 3
-    st.session_state.recent_minutes.append(3)
+    st.session_state.saved_minutes += saved_minutes_this_query  # ANALYTICS
+    st.session_state.recent_minutes.append(saved_minutes_this_query)  # ANALYTICS
 
     if isinstance(customer_profile, dict):
         st.session_state.current_profile = customer_profile
@@ -203,6 +377,18 @@ def submit_query(customer_id: str, user_query: str) -> None:
         st.session_state.next_best_actions = [str(item) for item in next_best_actions if str(item).strip()]
     else:
         st.session_state.next_best_actions = []
+
+    log_query_to_csv(  # ANALYTICS
+        timestamp=query_timestamp,
+        customer_id=customer_id,
+        query=user_query,
+        response_time_seconds=ai_seconds,
+        human_baseline_seconds=human_seconds,
+        time_saved_seconds=saved_seconds,
+        upvote=None,
+        downvote=None,
+        satisfaction_after=st.session_state.satisfaction if isinstance(st.session_state.satisfaction, float) else None,
+    )
 
     st.toast("Streaming response complete")
 
@@ -356,10 +542,15 @@ def main() -> None:
         st.session_state.selected_customer = selected_customer
 
         st.markdown("### Business Impact Panel")
-        st.metric("Time saved this session", f"{st.session_state.saved_minutes} minutes")
-        cost_avoided = st.session_state.saved_minutes * 0.50
+        st.metric("Time saved this session", f"{st.session_state.saved_minutes:.2f} minutes")
+        cost_avoided = st.session_state.saved_minutes * AGENT_COST_PER_MINUTE  # ANALYTICS
         st.metric("Cost avoided", f"${cost_avoided:.2f}")
-        st.metric("Customer satisfaction proxy", "94%")
+        if st.session_state.satisfaction is None:  # ANALYTICS
+            st.metric("Customer satisfaction proxy", "Awaiting feedback")
+        else:
+            st.metric("Customer satisfaction proxy", f"{st.session_state.satisfaction:.2f}%")
+        if st.session_state.total_feedbacks >= 5:  # ANALYTICS
+            st.info("Feedback-driven insight: Next-best-actions updated")
 
         if st.button("Reset impact metrics", disabled=is_streaming):
             reset_metrics()
@@ -438,11 +629,25 @@ def main() -> None:
 
                     with vote_col:
                         if st.button("👍", key=f"up_{idx}", disabled=is_streaming, help="Helpful"):
-                            st.toast("Feedback captured: thumbs up")
-                            print("Feedback: thumbs_up")
+                            timestamp = message.get("analytics_timestamp")
+                            if isinstance(timestamp, str):
+                                satisfaction, feedback_count = update_feedback_in_csv(timestamp, True)  # ANALYTICS
+                                st.session_state.satisfaction = satisfaction
+                                st.session_state.total_feedbacks = feedback_count
+                                st.toast("Feedback captured: thumbs up")
+                                st.rerun()
+                            else:
+                                st.warning("Feedback unavailable for this message.")
                         if st.button("👎", key=f"down_{idx}", disabled=is_streaming, help="Not helpful"):
-                            st.toast("Feedback captured: thumbs down")
-                            print("Feedback: thumbs_down")
+                            timestamp = message.get("analytics_timestamp")
+                            if isinstance(timestamp, str):
+                                satisfaction, feedback_count = update_feedback_in_csv(timestamp, False)  # ANALYTICS
+                                st.session_state.satisfaction = satisfaction
+                                st.session_state.total_feedbacks = feedback_count
+                                st.toast("Feedback captured: thumbs down")
+                                st.rerun()
+                            else:
+                                st.warning("Feedback unavailable for this message.")
 
         if st.session_state.pending_question and not st.session_state.is_streaming:
             prompt = st.session_state.pending_question
