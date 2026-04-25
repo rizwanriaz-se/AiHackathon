@@ -14,6 +14,7 @@ from langchain_chroma import Chroma
 from langchain_groq import ChatGroq
 from langchain_huggingface import HuggingFaceEmbeddings
 from pydantic import BaseModel
+from sse_starlette.sse import EventSourceResponse
 
 
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -305,7 +306,7 @@ def customer_profile(payload: CustomerProfileRequest) -> dict[str, object]:
 
 
 @app.post("/chat")
-def chat(payload: ChatRequest) -> dict[str, object]:
+async def chat(payload: ChatRequest) -> EventSourceResponse:
     print("payload:", payload)
     try:
         groq_api_key = os.getenv("GROQ_API_KEY")
@@ -325,25 +326,6 @@ def chat(payload: ChatRequest) -> dict[str, object]:
             docs = store.similarity_search(payload.query, k=5, filter={"customer_id": specific_customer["customer_id"]})
         if not docs:
             docs = store.similarity_search(payload.query, k=25 if is_segment_query else 5)
-
-        chunks = "\n\n".join(doc.page_content for doc in docs)
-        prompt = (
-            "You are a Customer 360 assistant for a bank. Use ONLY the following context to answer. "
-            "If you don't know, say \"I don't have that information.\"\n\n"
-            "Respond with:\n"
-            "1) A concise plain-English summary\n"
-            "2) If the query is about a customer segment, include a short list of matching customers.\n\n"
-            f"Context:\n{chunks}\n\n"
-            f"Question: {payload.query}\n"
-            "Answer:"
-        )
-
-        llm = ChatGroq(
-            api_key=groq_api_key,
-            model="llama-3.3-70b-versatile",
-            temperature=0.0,
-        )
-        answer = llm.invoke(prompt).content
 
         sources: list[str] = []
         for doc in docs:
@@ -370,16 +352,49 @@ def chat(payload: ChatRequest) -> dict[str, object]:
 
         customer_profile_data = specific_customer if specific_customer else None
         next_best_actions: list[str] = []
+
+        llm = ChatGroq(
+            api_key=groq_api_key,
+            model="llama-3.3-70b-versatile",
+            temperature=0.0,
+        )
+
         if customer_profile_data:
             next_best_actions = _generate_next_best_actions(llm, customer_profile_data)
 
-        return {
-            "answer": str(answer),
-            "sources": sources,
-            "structured_data": structured_data,  # NEW
-            "customer_profile": customer_profile_data,  # NEW
-            "next_best_actions": next_best_actions,  # NEW
-        }
+        chunks = "\n\n".join(doc.page_content for doc in docs)
+        prompt = (
+            "You are a Customer 360 assistant for a bank. Use ONLY the following context to answer. "
+            "If you don't know, say \"I don't have that information.\"\n\n"
+            "Respond with:\n"
+            "1) A concise plain-English summary\n"
+            "2) If the query is about a customer segment, include a short list of matching customers.\n\n"
+            f"Context:\n{chunks}\n\n"
+            f"Question: {payload.query}\n"
+            "Answer:"
+        )
+
+        async def event_generator():
+            full_answer_chunks: list[str] = []
+            async for chunk in llm.astream(prompt):
+                token = getattr(chunk, "content", "")
+                if token:
+                    full_answer_chunks.append(str(token))
+                    yield {"event": "token", "data": str(token)}
+
+            final_data = json.dumps(
+                {
+                    "answer": "".join(full_answer_chunks),
+                    "structured_data": structured_data,
+                    "customer_profile": customer_profile_data,
+                    "next_best_actions": next_best_actions,
+                    "sources": sources,
+                },
+                ensure_ascii=False,
+            )
+            yield {"event": "end", "data": final_data}
+
+        return EventSourceResponse(event_generator())
     except Exception as e:
         print("ERROR:", str(e))
         raise e

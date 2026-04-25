@@ -12,3 +12,5 @@ sentence-transformers
 python-dotenv
 requests
 fpdf
+sse-starlette
+httpx
